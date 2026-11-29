@@ -1,45 +1,21 @@
 {
-"generated": 1795910480,
+"generated": 1795946474,
 "posts": [
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\">Anthropic denies that Claude is ‘trained to sabotage work’</a></b>\n<i>TechCrunch AI · 🟧 Claude · 3h ago</i>\n\n• Anthropic is responding to claims that Claude deliberately sabotages certain work tasks.\n• The company denies intentional work sabotage by its chatbot.\n• Accusations about Claude&#x27;s behavior prompted formal response from Anthropic.\n\n<a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\">Read more →</a>",
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/\">Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data</a></b>\n<i>The Decoder · 🟢 ChatGPT · 25m ago</i>\n\n• Amateur astronomers used OpenAI Codex to analyze NASA telescope data and identified potential exoplanet candidates.\n• An independent expert confirmed two of their findings, though actual planet existence remains uncertain.\n• Project demonstrates AI tools enabling citizen scientists to search historical astronomical data for discoveries.\n\n<a href=\"https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-deepep-updates\">DeepSeek Updates Open-Source Ascend 950 Operators After the September Release</a></b>\n<i>Pandaily (China) · 🐳 DeepSeek · 🌏 Asia · 8h ago</i>\n\n• DeepSeek released November updates to multiple Ascend 950 optimization tools including FlashMLA and DeepGEMM.\n• Updates are repository self-reports without a new underlying model release.\n• Tools target performance improvements for Ascend 950 hardware acceleration.\n\n<a href=\"https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-deepep-updates\">Read more →</a>",
+"photo": "https://cms-image.pandaily.com/1/deepseek_512d4e04cb.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html\">AI is tackling one of healthcare’s least glamorous problems: The staff rota</a></b>\n<i>CNBC Tech · 4h ago</i>\n\n• AI-powered systems are automating hospital staff scheduling to reduce administrative burden on clinicians.\n• Health-tech companies and hospitals deploying scheduling AI to cut time spent on roster management.\n• Application addresses healthcare&#x27;s operational efficiency gaps beyond clinical care.\n\n<a href=\"https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/\">New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</a></b>\n<i>The Decoder · 🟢 ChatGPT · 5h ago</i>\n\n• UK AI Security Institute questions effectiveness of standard sabotage tests for AI safety monitors.\n• A GPT-5.4-based monitor missed 23 percent of harmful actions under novel attacks versus 0.2-0.5 percent under standard tests.\n• Current AI safety testing methods may not catch novel attack variations.\n\n<a href=\"https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/\">UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence</a></b>\n<i>The Decoder · 🟧 Claude · 10h ago</i>\n\n• UK Parliament demands Anthropic release unredacted METR safety report by December 4.\n• Anthropic redacted most informative evidence from the AI acceleration safety study before publication.\n• METR criticized the redactions, raising transparency concerns about AI safety research.\n\n<a href=\"https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/\">Google Deepmind&#x27;s &quot;Humanity&#x27;s First Exam&quot; shows top AI models still fail simple everyday tasks under repeated runs</a></b>\n<i>The Decoder · 🟢 ChatGPT · 🔵 Gemini · 12h ago</i>\n\n• Google Deepmind&#x27;s test shows top AI models fail simple tasks when requiring sustained accuracy across 16 consecutive answers.\n• Even GPT-6.2 Astra solves task families individually but struggles with repeated reliability.\n• Visual perception issues account for 73 percent of model failures.\n\n<a href=\"https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/\">Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots</a></b>\n<i>The Decoder · 🔵 Gemini · 13h ago</i>\n\n• Robotics startup Embo raised $110 million seed funding to develop universal robot brain using world models.\n• Embo&#x27;s AI learns physics from internet video and practices in simulation before real deployment.\n• Google Deepmind, Meta, and MIT researchers are backing the venture.\n\n<a href=\"https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo.png"
-},
-{
-"text": "💳 Agentic Commerce\n<b><a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4tdGhxbVpPV2Z0UWlaVkU4X0xQUFNKbVo5YzIwbldzcld1SXRXREFnR21xYXBVNW1nNVlLVEx2RTdXaENWZENzOWFYVTlNcVExX2FLNW1JbXp0RWRIMWtYbUJpMFRzaUxJTjBlajhTLWdJY1V0ZGNrWmxZV2Fodw?oc=5\">AI agent orders pizza with no bank card in UK first</a></b>\n<i>Yahoo Finance UK · 13h ago</i>\n\n• An AI agent successfully ordered pizza without a physical bank card in the UK.\n• The transaction demonstrates autonomous AI capability for real-world commerce.\n• Achievement marks first reported no-card pizza order by AI in UK.\n\n<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4tdGhxbVpPV2Z0UWlaVkU4X0xQUFNKbVo5YzIwbldzcld1SXRXREFnR21xYXBVNW1nNVlLVEx2RTdXaENWZENzOWFYVTlNcVExX2FLNW1JbXp0RWRIMWtYbUJpMFRzaUxJTjBlajhTLWdJY1V0ZGNrWmxZV2Fodw?oc=5\">Read more →</a>",
-"photo": null
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">Code-driven AI illustrations are more useful than images from dedicated image models</a></b>\n<i>Simon Willison · 6h ago</i>\n\n• Frontier LLMs from late 2026 generate code-driven images superior to dedicated image models for visual reasoning.\n• Text-output models outperform specialized image generators at design and creative tasks.\n• 2D and 3D model generation via code output shows emerging capability trend.\n\n<a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">Read more →</a>",
-"photo": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/\">Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms&#x27; proofs &quot;toxic waste&quot;</a></b>\n<i>The Decoder · 9h ago</i>\n\n• Mathematician Terence Tao envisions &quot;Big Math&quot; with human-AI teams systematically solving thousands of problems.\n• Tao calls AI proofs from major tech firms &quot;toxic waste&quot; because they lack explainability despite solving problems.\n• He advocates for collaborative human-AI mathematics over solo research.\n\n<a href=\"https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html\">AI data center boom strains construction labor across the U.S.</a></b>\n<i>CNBC Tech · 10h ago</i>\n\n• AI data center construction boom strains labor supply in U.S. cities like Abilene, Texas.\n• Local economies face both positive economic growth and labor shortage challenges.\n• Infrastructure expansion for AI creates ripple effects across construction employment.\n\n<a href=\"https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html\">Read more →</a>",
-"photo": null
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/\">Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</a></b>\n<i>TechCrunch AI · 10h ago</i>\n\n• Sakana AI develops homegrown models to strengthen Japan&#x27;s industrial competitiveness beyond national security.\n• The startup aims to reduce dependence on foreign AI models for Japanese businesses.\n• CEO emphasizes broader economic competitiveness goals beyond security-only focus.\n\n<a href=\"https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/\">Read more →</a>",
-"photo": null
+"text": "🌐 AI Industry\n<b><a href=\"https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs\">This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer</a></b>\n<i>Analytics India Magazine · 🌏 Asia · 4h ago</i>\n\n• Bengaluru startup Dognosis combines trained dogs with AI video models to detect cancer biomarkers.\n• Developed proprietary AI model based on Meta&#x27;s V-JEPA for analyzing canine body language and physiology.\n• Approach leverages dogs&#x27; olfactory abilities paired with AI interpretation of behavioral and biological signals.\n\n<a href=\"https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs\">Read more →</a>",
+"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1795789086793-gdlmib.webp"
 }
 ]
 }
