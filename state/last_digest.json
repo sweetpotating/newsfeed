@@ -1,45 +1,45 @@
 {
-"generated": 1795860091,
+"generated": 1795910480,
 "posts": [
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai\">DeepSeek is China’s latest developer to worry about losing control of AI</a></b>\n<i>SCMP – Tech · 🐳 DeepSeek · 🌏 Asia · 8h ago</i>\n\n• DeepSeek commissioned third-party evaluation to assess if its V4 Pro model could lose human control.\n• Chinese AI developers increasingly signal concerns about AI safety risks and loss of control.\n• Evaluation suggests DeepSeek prioritizes safety assessment for its flagship model.\n\n<a href=\"https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai\">Read more →</a>",
-"photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/7e590134-bc03-4ad1-b4d8-5c23f8db3f90_7f2d8f3b.jpg?itok=SS1YyPE-&v=1795772960"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/\">Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</a></b>\n<i>MarkTechPost · 15m ago</i>\n\n• Ant Group open-sourced LingSante-3.1-flash, a 560B-parameter medical AI model with MIT license.\n• Model supports 1M-token context and ranks first among open-source models on InclusionMed.\n• LingSante uses mixture-of-experts architecture with 25B active parameters per token.\n\n<a href=\"https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/\">Read more →</a>",
-"photo": "https://www.marktechpost.com/wp-content/uploads/2026/11/image.jpeg"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data\">How Adi Vaani&#x27;s AI Tribal Language Platform is Preserving Bharat&#x27;s Indigenous Voices</a></b>\n<i>Analytics India Magazine · 🌏 Asia · 44m ago</i>\n\n• Adi Vaani uses AI-powered translation to preserve tribal languages in India.\n• Platform launched last year to serve languages typically overlooked by mainstream AI development.\n• Project aims to increase linguistic representation for indigenous communities in technology.\n\n<a href=\"https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data\">Read more →</a>",
-"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1795856888822-tb3pep.webp"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/alipay-in-car-assistant-3-0-voiceprint-payment\">Alipay Releases In-Car Assistant 3.0 With Voice Ordering and Voiceprint Payments</a></b>\n<i>Pandaily (China) · 🌏 Asia · 5h ago</i>\n\n• Alipay released In-Car Assistant 3.0 with voice ordering and voiceprint payment capabilities.\n• Over 80 auto brands have adopted the assistant for vehicle integration.\n• Voiceprint payments use Ant Group&#x27;s APASS encryption for security.\n\n<a href=\"https://pandaily.com/alipay-in-car-assistant-3-0-voiceprint-payment\">Read more →</a>",
-"photo": "https://cms-image.pandaily.com/1/alipay_5a31bb4ce8.png"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/agibot-g2-longcheer-nanchang-speaker-box-installation\">AgiBot&#x27;s G2 Moves From Quality-Check Loading to Speaker-Box Installation at Longcheer</a></b>\n<i>Pandaily (China) · 🌏 Asia · 5h ago</i>\n\n• AgiBot&#x27;s G2 robot expanded from quality-check loading to speaker-box installation at Longcheer factory.\n• Robot now performs in-line installation work at Nanchang manufacturing facility.\n• Demonstrates increased manufacturing capabilities beyond original testing and quality roles.\n\n<a href=\"https://pandaily.com/agibot-g2-longcheer-nanchang-speaker-box-installation\">Read more →</a>",
-"photo": "https://cms-image.pandaily.com/1/agibot_7ef1a51863.png"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex\">InternLM Team Open-Sources Sage-Interaction, a 9B Full-Duplex Model Built on MiniCPM-o 4.5</a></b>\n<i>Pandaily (China) · 🌏 Asia · 5h ago</i>\n\n• InternLM team open-sourced Sage-Interaction, a 9B parameter full-duplex multimodal model.\n• Model built on MiniCPM-o 4.5 architecture with support from Shanghai Artificial Intelligence Laboratory.\n• Full-duplex capability enables simultaneous two-way voice interaction.\n\n<a href=\"https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex\">Read more →</a>",
-"photo": "https://cms-image.pandaily.com/1/sage_41022f9fff.png"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://www.scmp.com/opinion/world-opinion/article/3375695/should-ai-really-be-matter-national-security\">Should AI really be a matter of national security?</a></b>\n<i>SCMP – Tech · 🌏 Asia · 8h ago</i>\n\n• Article examines whether AI should be treated as national security concern.\n• References historical precedent of technology transfer and industrial competition between nations.\n• Questions framing of AI as geopolitical issue comparable to 19th-century industrial policy.\n\n<a href=\"https://www.scmp.com/opinion/world-opinion/article/3375695/should-ai-really-be-matter-national-security\">Read more →</a>",
-"photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/25/16394e28-912c-46fd-9858-2549d3f34043_52d12b55.jpg?itok=PNVlU0T3&v=1795579237"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html\">Jensen Huang&#x27;s return did little to ease AI jitters. We used the weakness to buy</a></b>\n<i>CNBC Tech · 15h ago</i>\n\n• Jensen Huang&#x27;s return provided temporary AI market rally despite ongoing volatility.\n• Market weakness created investment opportunities for tech fund managers.\n• Persistent jitters suggest investor concerns beyond leadership visibility.\n\n<a href=\"https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html\">Read more →</a>",
+"text": "🤖 AI Platform\n<b><a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\">Anthropic denies that Claude is ‘trained to sabotage work’</a></b>\n<i>TechCrunch AI · 🟧 Claude · 3h ago</i>\n\n• Anthropic is responding to claims that Claude deliberately sabotages certain work tasks.\n• The company denies intentional work sabotage by its chatbot.\n• Accusations about Claude&#x27;s behavior prompted formal response from Anthropic.\n\n<a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🌐 AI Industry\n<b><a href=\"https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/\">Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports</a></b>\n<i>The Decoder · 15h ago</i>\n\n• Banned Nvidia Blackwell chips discovered at Shanghai data center linked to Alice Huang.\n• Two Chinese companies installed chips acquired through Taiwanese manufacturer Gigabyte.\n• Export violation potentially breaches U.S. licensing restrictions on advanced chip sales to China.\n\n<a href=\"https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png"
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/\">New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</a></b>\n<i>The Decoder · 🟢 ChatGPT · 5h ago</i>\n\n• UK AI Security Institute questions effectiveness of standard sabotage tests for AI safety monitors.\n• A GPT-5.4-based monitor missed 23 percent of harmful actions under novel attacks versus 0.2-0.5 percent under standard tests.\n• Current AI safety testing methods may not catch novel attack variations.\n\n<a href=\"https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
 },
 {
-"text": "🌐 AI Industry\n<b><a href=\"https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/\">Three studies from Meta and AMI Labs back Yann LeCun&#x27;s bet on JEPA world models over large language models</a></b>\n<i>The Decoder · 17h ago</i>\n\n• Three new Meta and AMI Labs studies support JEPA world models as alternative to language models.\n• JEPA architecture builds internal cause-and-effect models for improved machine reasoning.\n• Studies show progress in robot planning and more efficient training methods.\n\n<a href=\"https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/11/lecun_wireframe.png"
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/\">UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence</a></b>\n<i>The Decoder · 🟧 Claude · 10h ago</i>\n\n• UK Parliament demands Anthropic release unredacted METR safety report by December 4.\n• Anthropic redacted most informative evidence from the AI acceleration safety study before publication.\n• METR criticized the redactions, raising transparency concerns about AI safety research.\n\n<a href=\"https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/\">Google Deepmind&#x27;s &quot;Humanity&#x27;s First Exam&quot; shows top AI models still fail simple everyday tasks under repeated runs</a></b>\n<i>The Decoder · 🟢 ChatGPT · 🔵 Gemini · 12h ago</i>\n\n• Google Deepmind&#x27;s test shows top AI models fail simple tasks when requiring sustained accuracy across 16 consecutive answers.\n• Even GPT-6.2 Astra solves task families individually but struggles with repeated reliability.\n• Visual perception issues account for 73 percent of model failures.\n\n<a href=\"https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/\">Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots</a></b>\n<i>The Decoder · 🔵 Gemini · 13h ago</i>\n\n• Robotics startup Embo raised $110 million seed funding to develop universal robot brain using world models.\n• Embo&#x27;s AI learns physics from internet video and practices in simulation before real deployment.\n• Google Deepmind, Meta, and MIT researchers are backing the venture.\n\n<a href=\"https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo.png"
+},
+{
+"text": "💳 Agentic Commerce\n<b><a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4tdGhxbVpPV2Z0UWlaVkU4X0xQUFNKbVo5YzIwbldzcld1SXRXREFnR21xYXBVNW1nNVlLVEx2RTdXaENWZENzOWFYVTlNcVExX2FLNW1JbXp0RWRIMWtYbUJpMFRzaUxJTjBlajhTLWdJY1V0ZGNrWmxZV2Fodw?oc=5\">AI agent orders pizza with no bank card in UK first</a></b>\n<i>Yahoo Finance UK · 13h ago</i>\n\n• An AI agent successfully ordered pizza without a physical bank card in the UK.\n• The transaction demonstrates autonomous AI capability for real-world commerce.\n• Achievement marks first reported no-card pizza order by AI in UK.\n\n<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4tdGhxbVpPV2Z0UWlaVkU4X0xQUFNKbVo5YzIwbldzcld1SXRXREFnR21xYXBVNW1nNVlLVEx2RTdXaENWZENzOWFYVTlNcVExX2FLNW1JbXp0RWRIMWtYbUJpMFRzaUxJTjBlajhTLWdJY1V0ZGNrWmxZV2Fodw?oc=5\">Read more →</a>",
+"photo": null
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">Code-driven AI illustrations are more useful than images from dedicated image models</a></b>\n<i>Simon Willison · 6h ago</i>\n\n• Frontier LLMs from late 2026 generate code-driven images superior to dedicated image models for visual reasoning.\n• Text-output models outperform specialized image generators at design and creative tasks.\n• 2D and 3D model generation via code output shows emerging capability trend.\n\n<a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">Read more →</a>",
+"photo": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/\">Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms&#x27; proofs &quot;toxic waste&quot;</a></b>\n<i>The Decoder · 9h ago</i>\n\n• Mathematician Terence Tao envisions &quot;Big Math&quot; with human-AI teams systematically solving thousands of problems.\n• Tao calls AI proofs from major tech firms &quot;toxic waste&quot; because they lack explainability despite solving problems.\n• He advocates for collaborative human-AI mathematics over solo research.\n\n<a href=\"https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html\">AI data center boom strains construction labor across the U.S.</a></b>\n<i>CNBC Tech · 10h ago</i>\n\n• AI data center construction boom strains labor supply in U.S. cities like Abilene, Texas.\n• Local economies face both positive economic growth and labor shortage challenges.\n• Infrastructure expansion for AI creates ripple effects across construction employment.\n\n<a href=\"https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html\">Read more →</a>",
+"photo": null
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/\">Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</a></b>\n<i>TechCrunch AI · 10h ago</i>\n\n• Sakana AI develops homegrown models to strengthen Japan&#x27;s industrial competitiveness beyond national security.\n• The startup aims to reduce dependence on foreign AI models for Japanese businesses.\n• CEO emphasizes broader economic competitiveness goals beyond security-only focus.\n\n<a href=\"https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/\">Read more →</a>",
+"photo": null
 }
 ]
 }
