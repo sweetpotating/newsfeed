@@ -728,6 +728,7 @@
 "2e36c9a4780ff7ba": 1795600882.0653634,
 "2e4ad10c4edb8fd2": 1794477652.4453502,
 "2e617ecb3884b5fd": 1792810849.57196,
+"2e74cf78a57ac884": 1796076057.5782187,
 "2ea9e43661fb5cfd": 1792364448.316334,
 "2eafd06bf8fb84e2": 1794409265.4644518,
 "2eb0eeefec6e6320": 1793311281.4924605,
@@ -931,7 +932,6 @@
 "3a3ea46b43b8fa68": 1794510065.9161477,
 "3a4093dec5aeddc1": 1793818890.119445,
 "3a43949d6067dd72": 1795176078.9454055,
-"3a4573beabe45b75": 1792188031.7227561,
 "3a5c667a8c621850": 1795748494.6713269,
 "3a70659cfda27e04": 1795636879.302679,
 "3a772b0a34d9ef87": 1792670485.2259777,
@@ -1625,6 +1625,7 @@
 "69b29be5b4cd3d21": 1795176064.5739264,
 "69b9c0657ac3a25e": 1793703652.7223678,
 "69d5e2637e26f674": 1793221242.406675,
+"69dfe37cd92889db": 1796076066.6279695,
 "69f897f4d81003b2": 1793098846.6975708,
 "69fbaed98a3b3b7d": 1795132883.3687387,
 "6a1dd9fef9865e86": 1794434433.8704963,
@@ -1737,6 +1738,7 @@
 "709a0af2a2a9cc49": 1792414855.062862,
 "70a4447641e06e31": 1795438865.3195949,
 "70d4d9c6cc3b215a": 1793620868.4810832,
+"7100aa66485c315b": 1796076066.6279695,
 "71042f791027b1e5": 1794506471.6847327,
 "7104bc51c29585cc": 1792609267.0480084,
 "7110ef47c6aef354": 1793826075.9195108,
@@ -3489,6 +3491,7 @@
 "de84370b45bfd675": 1793286042.73255,
 "de8ddf04faa319ad": 1795428153.9149594,
 "de9ade1ccb61eb1b": 1795334460.0429354,
+"dea3baaa60ac97f5": 1796076066.6279695,
 "dea454024af7cff6": 1793311269.2299259,
 "ded49e444d91cadf": 1794556864.8186862,
 "ded49ed280d6875c": 1794927666.5245154,
@@ -4009,6 +4012,7 @@
 },
 "titles": {
 "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier": 1795968059.9881513,
+"A holiday for agentic payments? Not yet, but the seeds are there.": 1796076066.6279726,
 "AI Cyberattacks Leave Businesses Less Time to Respond": 1796029285.5274875,
 "AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C": 1796025644.555862,
 "AI investment startup Supertake raises $20m": 1796068845.7437031,
@@ -4018,6 +4022,7 @@
 "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders": 1796068845.7437031,
 "AI's 22-minute archive find has historians wondering whether their math moment has arrived": 1795950065.1868155,
 "Ace Waves Raises $10 Million For Agentic Customer Service": 1796058073.4548874,
+"After Nvidia\u2019s crisis, how high will the US chip wall against China go?": 1796076066.6279726,
 "Alibaba's Qwen Team Releases Qwen-Audio-Jev Code, Demos and Decision-Only Weights": 1796007679.8231611,
 "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data": 1795946445.7277682,
 "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027": 1796047272.9813917,
@@ -4067,6 +4072,7 @@
 "OpenAI says Apple is trying to crush its hardware ambitions": 1796050858.4215848,
 "OpenAI would rather have no superintelligence than one that takes control from humanity": 1796068845.7437031,
 "OpenAI\u2019s latest model cracked a historical mystery. That\u2019s a warning for the future.": 1796072485.8948746,
+"Papa John's, TrueLayer test AI-led Pay by Bank": 1796076066.6279726,
 "Q3 Call Reports: Checking In On Evolve & Varo": 1795964447.729161,
 "Retail AI Becomes a Bargaining Issue as it Reshapes Store Work": 1796058073.4548874,
 "Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback": 1796014844.6802227,
@@ -4097,5 +4103,5 @@
 "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale": 1796043637.1666558,
 "\u2018Like Being Friends With Your Drug Dealer\u2019: Inside AA for AI": 1796025644.555862
 },
-"updated": 1796072485
+"updated": 1796076066
 }
