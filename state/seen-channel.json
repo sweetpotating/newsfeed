@@ -751,6 +751,7 @@
 "3011068b26749eb8": 1795158067.1626744,
 "3014cc79e4ae354a": 1793732464.5384765,
 "3018692de3733c48": 1792429272.2921124,
+"3032eb2f1af83c2c": 1796040034.2744172,
 "303ea7c43bc8563e": 1793671272.6019194,
 "304344f1c5f0d72b": 1793516459.4567585,
 "304f12639ef8840a": 1795608068.0830617,
@@ -1856,6 +1857,7 @@
 "797053fd36040a15": 1793754062.5760012,
 "79a0799496f09bf0": 1793142048.6956415,
 "79a6e6114db88a72": 1795006855.907413,
+"79abadd8725fbba9": 1796040030.2194226,
 "79c814180f5079e5": 1795716065.4825337,
 "79da46eba56dbaaa": 1793754062.5760012,
 "79dcf6588294b545": 1795557661.2609975,
@@ -2304,6 +2306,7 @@
 "9729256a912ecf2d": 1793376075.087431,
 "9752444867e3d35a": 1795460438.8648493,
 "97583856a98b8eee": 1793912480.2472382,
+"975846fff67252b3": 1796040030.2194226,
 "97731e6dbc437772": 1795694470.2214377,
 "9787756519799368": 1794294051.5945556,
 "97adab01dbf7344a": 1794416442.979115,
@@ -3534,6 +3537,7 @@
 "e254ac178fa16d84": 1794488479.5143704,
 "e258d3dfbeab7ea0": 1794913267.6711047,
 "e277af765ecd4707": 1793606466.177912,
+"e2994507f1f2bda2": 1796040030.2194226,
 "e2ab686ef363227a": 1795611656.6130333,
 "e2b6407cfa6894d3": 1795039254.0515528,
 "e2b8c54a42a0eca7": 1793206851.3864436,
@@ -3984,7 +3988,6 @@
 "titles": {
 "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier": 1795968059.9881513,
 "AI Cyberattacks Leave Businesses Less Time to Respond": 1796029285.5274875,
-"AI agent orders pizza with no bank card in UK first": 1795863675.2826452,
 "AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C": 1796025644.555862,
 "AI data center boom strains construction labor across the U.S.": 1795878022.0577598,
 "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota": 1795935668.4837315,
@@ -4006,7 +4009,7 @@
 "Code-driven AI illustrations are more useful than images from dedicated image models": 1795888860.2597694,
 "Coinbase Says AI Has Not Yet Defeated Encryption": 1795993258.895849,
 "DeepSeek Updates Open-Source Ascend 950 Operators After the September Release": 1795921255.352224,
-"Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs": 1795867231.6532748,
+"Edge AI in wonderland": 1796040034.27442,
 "Google Says Self-Improvement Driving AI Advances": 1796004036.1611512,
 "How Agentic AI is Changing the Way Data Centres Work": 1796022066.9952238,
 "InternLM Posts Sage-Med-Preview Weights for a 35B Medical Multimodal Model": 1796007679.8231611,
@@ -4021,7 +4024,6 @@
 "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets": 1796025644.555862,
 "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets": 1795993258.895849,
 "Q3 Call Reports: Checking In On Evolve & Varo": 1795964447.729161,
-"Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots": 1795863675.2826452,
 "Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback": 1796014844.6802227,
 "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security": 1795878022.0577598,
 "Samsung Prepares to Unveil Humanoid Robot Model": 1796000432.512008,
@@ -4039,5 +4041,5 @@
 "Why monetisation remains the missing piece in AI growth story": 1796036467.1821563,
 "\u2018Like Being Friends With Your Drug Dealer\u2019: Inside AA for AI": 1796025644.555862
 },
-"updated": 1796036467
+"updated": 1796040034
 }
