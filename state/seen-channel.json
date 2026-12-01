@@ -998,6 +998,7 @@
 "3e1b5b745309dbfa": 1793127679.7415578,
 "3e21bf261d77e299": 1794571285.729602,
 "3e315b9af1fda19d": 1792584071.6612651,
+"3e45fc938239aa49": 1796115660.5867102,
 "3e7715aff318b681": 1794816078.901783,
 "3e9f1530b539a4ae": 1795766473.593608,
 "3ea993db7e3c60d1": 1795204881.1347106,
@@ -1243,7 +1244,6 @@
 "4e8ddc1cbcf8f39a": 1793041246.5505047,
 "4e9f2fe65e74d033": 1794502857.7552814,
 "4eb9f7080b11166e": 1792526442.9476137,
-"4ec70068377524d7": 1792227656.6495383,
 "4ecb5611d5c268dd": 1792774846.1246743,
 "4ee109afa2914591": 1795554052.2201633,
 "4ef9ad5c3f156fac": 1793044880.7078319,
@@ -2005,7 +2005,6 @@
 "811681b40dfcc4a7": 1795564868.6012943,
 "811d55dbd0db28b3": 1792342872.8318443,
 "8139586a1ac12ba9": 1793260844.3853812,
-"815d0de21523a380": 1792227656.6495383,
 "81722883f22ceb2d": 1795687390.8467479,
 "81779b23afd361e3": 1792688463.321625,
 "81a176838c6102df": 1794488479.5143704,
@@ -3243,6 +3242,7 @@
 "ce150afd9879e225": 1794218468.9659567,
 "ce454798776ce931": 1795654871.9335744,
 "ce4a7faadff5307c": 1794384081.8695848,
+"ce4e6ce6169a07ec": 1796115660.5867102,
 "ce5984adc4e9c27e": 1794686449.888837,
 "ce62543186364f2a": 1793862051.3263736,
 "ce913d1426622fab": 1793980873.272255,
@@ -3561,6 +3561,7 @@
 "e1613c09db92792b": 1792760458.181828,
 "e17a11b37048ff20": 1792576856.5137813,
 "e1842b672534d279": 1794474077.8565705,
+"e1997cf42f36abd1": 1796115654.4300277,
 "e199a8a72a068404": 1793131277.9753067,
 "e19f3bf55ee9a325": 1794376859.7004774,
 "e1a8b4e1a378007e": 1793178062.2845435,
@@ -4070,6 +4071,7 @@
 "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong": 1796050858.4215848,
 "Coinbase Says AI Has Not Yet Defeated Encryption": 1795993258.895849,
 "DeepSeek recruits for office and computer-use AI agent teams": 1796108453.0310593,
+"DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway": 1796115660.5867136,
 "Duco partners AWS Quick to drive post-trade efficiency": 1796047272.9813917,
 "Edge AI in wonderland": 1796040034.27442,
 "Expeditors\u2019 AI Agents Save 128,000 Hours a Year": 1796061668.5086966,
@@ -4082,6 +4084,7 @@
 "Greater Zurich: A frontier lab for physical AI": 1796072485.8948746,
 "How Agentic AI is Changing the Way Data Centres Work": 1796022066.9952238,
 "Huawei Cloud brings Ascend 950 AI computing service to overseas markets": 1796108453.0310593,
+"India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions": 1796115660.5867136,
 "Inside Seres' Super Factories: A Chongqing Tour of Assembly and Range-Extenders": 1796043637.1666558,
 "InternLM Posts Sage-Med-Preview Weights for a 35B Medical Multimodal Model": 1796007679.8231611,
 "Introducing Olmicro: Small, efficient hybrid models built in the open": 1796058073.4548874,
@@ -4141,5 +4144,5 @@
 "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale": 1796043637.1666558,
 "\u2018Like Being Friends With Your Drug Dealer\u2019: Inside AA for AI": 1796025644.555862
 },
-"updated": 1796112070
+"updated": 1796115660
 }
