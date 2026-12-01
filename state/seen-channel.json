@@ -116,6 +116,7 @@
 "0676def7896cb16a": 1793210463.3807302,
 "068e6e0522a87315": 1793019659.689776,
 "06baa2b7ce2d8640": 1792587646.1744637,
+"06c06b4836a40b1f": 1796086864.7634747,
 "06cf1d27df7d1599": 1795010505.0958245,
 "06d686c4b4895872": 1792630858.2570767,
 "06ebd08f939ca6c7": 1795032091.4150665,
@@ -762,6 +763,7 @@
 "3032eb2f1af83c2c": 1796040034.2744172,
 "303ea7c43bc8563e": 1793671272.6019194,
 "304344f1c5f0d72b": 1793516459.4567585,
+"30449da37d49b54c": 1796086864.7634747,
 "304f12639ef8840a": 1795608068.0830617,
 "306e2fbc2202adf7": 1794924061.980119,
 "3074755342b9ddd9": 1793440842.0216045,
@@ -3690,6 +3692,7 @@
 "ea927bba19898b68": 1793790068.826647,
 "eaa0ebff7daf626e": 1792688475.8787105,
 "eaa5641d53afb2e6": 1796050858.421578,
+"eab2971cb51256bc": 1796086859.1196854,
 "eaba440dbf1b2c97": 1794978044.3809445,
 "eac86c7944cf901e": 1792638069.0298421,
 "ead6fc0a2c6a0e53": 1794297690.9672627,
@@ -4030,6 +4033,7 @@
 "AI learns from us. How can we learn from AI?": 1796036467.1821563,
 "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders": 1796068845.7437031,
 "AI's 22-minute archive find has historians wondering whether their math moment has arrived": 1795950065.1868155,
+"AWS launches specialised AI for financial services": 1796086864.7634773,
 "Ace Waves Raises $10 Million For Agentic Customer Service": 1796058073.4548874,
 "After Nvidia\u2019s crisis, how high will the US chip wall against China go?": 1796076066.6279726,
 "Alibaba's Qwen Team Releases Qwen-Audio-Jev Code, Demos and Decision-Only Weights": 1796007679.8231611,
@@ -4094,6 +4098,7 @@
 "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows": 1795953639.7828417,
 "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August": 1796072485.8948746,
 "State of Open Source on Hugging Face: Fall 2026": 1796079659.433139,
+"Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant": 1796086864.7634773,
 "Taiwan\u2019s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia": 1796054492.4267335,
 "Tencent launches Chatterfly voice assistant for writing and editing": 1796025644.555862,
 "The College Board says SAT test taker data was breached with help from AI": 1796072485.8948746,
@@ -4116,5 +4121,5 @@
 "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale": 1796043637.1666558,
 "\u2018Like Being Friends With Your Drug Dealer\u2019: Inside AA for AI": 1796025644.555862
 },
-"updated": 1796083276
+"updated": 1796086864
 }
