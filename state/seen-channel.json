@@ -792,7 +792,6 @@
 "31aa94a6b2a00b43": 1793757673.5411599,
 "31bd4863962983df": 1794340868.8532608,
 "31d014676a8a8700": 1795140063.0383883,
-"31d0de908f0db44a": 1792216855.141297,
 "31d407a19d323b4c": 1793188865.3070505,
 "31e584dc281d8d6a": 1794578462.0349548,
 "321169f2c539bb73": 1794600068.8656669,
@@ -2011,6 +2010,7 @@
 "81c74f335aaddc07": 1793332860.3288517,
 "81d6020c5e0968f0": 1792530080.8306975,
 "81ec587dedb95dfc": 1795723247.2206736,
+"81fd5126870dc5a6": 1796104864.3645558,
 "821207bbd38f582e": 1795608068.0830617,
 "82196d4ece0a644e": 1793959268.6835222,
 "8221d0828c498e6c": 1793685697.0865858,
@@ -2230,6 +2230,7 @@
 "90ea81d2bf9bf94b": 1793019673.53156,
 "90eef7d7b2cfd1cd": 1792483275.8307056,
 "90ef4cfb62c4402d": 1796050844.935688,
+"9120f2da630297b3": 1796104859.792818,
 "91237f2a791bc256": 1795410081.2083948,
 "914390e21f11100e": 1792515680.37469,
 "9143fa949d35022c": 1794873681.633083,
@@ -3853,6 +3854,7 @@
 "f49e1bcc1c732ccc": 1794326463.076508,
 "f4a1efa97a6ff758": 1795140063.0383883,
 "f4b9cd0765da8c30": 1792526442.9476137,
+"f4cff1c0fb717397": 1796104859.792818,
 "f4e15d7a84db9398": 1792666850.6005726,
 "f4e1b5206f923a80": 1793840445.1192534,
 "f4e22f4df9418257": 1793887256.6243508,
@@ -4113,7 +4115,6 @@
 "The Return of Global Collect": 1796101276.1348548,
 "These early Cyber Monday gaming laptop deals offer the most GPU for the least money": 1795978882.8510778,
 "These ex-Stripe engineers just raised $10 million to tame unpredictable AI agents": 1796065263.3274553,
-"This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer": 1795932022.8893611,
 "This startup uses AI to predict building and bridge collapses from space": 1796050858.4215848,
 "UBTECH Unveils Walker S3 Industrial Humanoid With 2,070 TOPS and Eight-Hour Runtime": 1796007679.8231611,
 "Using Muse, ChatGPT's dots or Grok Bot on Cyber Monday? How to let an AI agent shop without getting burned": 1795975234.219473,
@@ -4125,9 +4126,10 @@
 "Where Builders Meet Agentic AI: What to Expect at the Intuit India AI Summit This December": 1796065263.3274553,
 "Why mixed-asset funds are Hong Kong investors\u2019 answer to AI, geopolitical risks": 1796032861.104825,
 "Why monetisation remains the missing piece in AI growth story": 1796036467.1821563,
+"[Webinar Alert] Inside Production Inference: The Engineering and Economics of Serving AI at Scale": 1796104864.364559,
 "easyJet connects flights and holidays to Meta's Muse AI agent": 1796061668.5086966,
 "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale": 1796043637.1666558,
 "\u2018Like Being Friends With Your Drug Dealer\u2019: Inside AA for AI": 1796025644.555862
 },
-"updated": 1796101276
+"updated": 1796104864
 }
