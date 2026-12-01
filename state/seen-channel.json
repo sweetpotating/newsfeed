@@ -106,7 +106,6 @@
 "060922a73e08bfeb": 1795608068.0830617,
 "06095cc03a711f52": 1794938504.7159865,
 "060f9cf8d78b47b5": 1792681254.2796597,
-"0633e4e2eef0690e": 1792202459.8880079,
 "064d8fb5049e11e0": 1795219268.9355185,
 "06564e9c13384ba6": 1793304038.9925997,
 "0660fb0776416d2f": 1793311281.4924605,
@@ -403,6 +402,7 @@
 "1a462ae1ef1ec8b1": 1793314871.0537257,
 "1a5c5e54bd6b7e31": 1792375240.012643,
 "1a69e87e8210a9ef": 1794319267.3203418,
+"1a6e8076d6f07ecc": 1796090486.7353635,
 "1a7caf61dab36232": 1794560475.3331509,
 "1a8a7049060f72aa": 1793631669.9479055,
 "1a8f4cfc5e81a49a": 1794268868.6716173,
@@ -904,6 +904,7 @@
 "380a952a0f9ffbfa": 1794330059.1950133,
 "3812b4d599bb7adb": 1792854050.723186,
 "38189da2d0c33dd1": 1793224870.9615343,
+"384d6d2ba90d8386": 1796090486.7353635,
 "386c212892574f29": 1792616455.291561,
 "38715d90bd30f009": 1792587658.0392437,
 "3884b11bc55ae46c": 1793300458.5974588,
@@ -3318,7 +3319,6 @@
 "d2d350a755c2d2d2": 1793635244.474446,
 "d2dcfc2af6dd008d": 1794416458.6958547,
 "d2f90fb918d969fe": 1794952861.2877522,
-"d3257515bcd0b334": 1792202465.7496154,
 "d35686dd2a6d62c5": 1793048450.8831046,
 "d360b932e8e22f97": 1795564868.6012943,
 "d363b026f0d913e8": 1794272454.9585388,
@@ -3567,7 +3567,6 @@
 "e1f66160c6341ed6": 1793779248.3323498,
 "e1fe558c115895ca": 1792375228.757246,
 "e22d51544706454e": 1794135641.1807,
-"e24b61a9d7bb4db9": 1792202465.7496154,
 "e254ac178fa16d84": 1794488479.5143704,
 "e258d3dfbeab7ea0": 1794913267.6711047,
 "e277af765ecd4707": 1793606466.177912,
@@ -4033,6 +4032,7 @@
 "AI learns from us. How can we learn from AI?": 1796036467.1821563,
 "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders": 1796068845.7437031,
 "AI's 22-minute archive find has historians wondering whether their math moment has arrived": 1795950065.1868155,
+"AWS Launches AI Agents That Predict Returns and Process Refunds": 1796090486.7353668,
 "AWS launches specialised AI for financial services": 1796086864.7634773,
 "Ace Waves Raises $10 Million For Agentic Customer Service": 1796058073.4548874,
 "After Nvidia\u2019s crisis, how high will the US chip wall against China go?": 1796076066.6279726,
@@ -4077,6 +4077,7 @@
 "Lawsuit Accuses Perplexity of Tracking Users Despite Privacy Toggle": 1796072485.8948746,
 "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap": 1795957271.1093934,
 "Manifold AI Releases WorldScape Policy 2.5-Preview, a World-Action Model": 1796032861.104825,
+"Mastercard and Krungthai Bank expand agentic commerce with bank account payments": 1796090486.7353668,
 "Ministry of Education Issues an AI Literacy Framework (2026 Edition) for School Students": 1796029285.5274875,
 "More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester": 1796011260.3185935,
 "Nearly 8 in 10 Black Friday BNPL Shoppers Tried a New Provider": 1796061668.5086966,
@@ -4121,5 +4122,5 @@
 "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale": 1796043637.1666558,
 "\u2018Like Being Friends With Your Drug Dealer\u2019: Inside AA for AI": 1796025644.555862
 },
-"updated": 1796086864
+"updated": 1796090486
 }
