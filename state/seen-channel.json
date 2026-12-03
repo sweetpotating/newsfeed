@@ -2590,6 +2590,7 @@
 "a087e0f4ef2fb499": 1796133630.904584,
 "a08ad3759bf9d13e": 1793145668.8877885,
 "a091ce6e6915d852": 1795204881.1347106,
+"a0a62a5c972a01af": 1796256037.1613584,
 "a0d04bf35bb2d87b": 1794934894.502341,
 "a0d7ec6e3cea5713": 1795518061.2017066,
 "a0ea6ad5828e7a17": 1795010505.0958245,
@@ -4254,7 +4255,6 @@
 "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production": 1796119294.2932565,
 "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019": 1796245292.8373408,
 "Birlasoft, PTC Expand Partnership With Focus on AI in Engineering, Manufacturing": 1796119294.2932565,
-"Black Friday Shoppers Begin Testing AI\u2019s Potential": 1796079659.433139,
 "Building GenAI Apps and AI Agents? Intel Can Tell How to Do It On Your Laptop": 1796194872.8118312,
 "ByteDance reportedly plans Seedance 3.0 release in late December": 1796108453.0310593,
 "ByteDance\u2019s CapCut lands in ChatGPT as Chinese AI firms press advantage in video": 1796126467.7142828,
@@ -4276,7 +4276,6 @@
 "Don\u2019t Panic: AI Is Still Too Lazy to Improve Itself (For Now)": 1796241666.1538925,
 "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway": 1796115660.5867136,
 "EVA-Bench Goes Multilingual: What English Scores Don't Tell You": 1796227268.9641058,
-"February's Steam Next Fest is canceled as Valve is swamped by AI slop": 1796079659.433139,
 "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome": 1796137300.369107,
 "Forget the hyperbole. Here's what Anthropic's encryption paper really means.": 1796155280.1140947,
 "From Character.AI's Crisis to Rocket New's Shutdown: A Look Inside 2026's AI Graveyard": 1796220069.64857,
@@ -4317,6 +4316,7 @@
 "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang": 1796220069.64857,
 "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder": 1796144470.831907,
 "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch": 1796227268.9641058,
+"Moving agentic AI from promise to performance": 1796256037.1613615,
 "Muse Charm launches this week, and it\u2019s going on sale today": 1796148083.1911266,
 "NIQ and Similarweb Launch Agentic Commerce Measurement, Linking AI Product Recommendations to Online Sales": 1796212856.6959717,
 "NSA urges faster encryption upgrades as AI discovery raises security risks": 1796245292.8373408,
@@ -4355,7 +4355,6 @@
 "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds": 1796151683.827426,
 "Spotify Wrapped 2026 ships you with your favorite artists": 1796216485.4598563,
 "State AI Officers Take on Broader Duties as Role Evolves": 1796144470.831907,
-"State of Open Source on Hugging Face: Fall 2026": 1796079659.433139,
 "StepFun Lists Formal Step 5 on Its Official API, Qoder and Command Code": 1796094067.724445,
 "Stripe acquires AI coding agent startup ArchAstro": 1796223693.0729825,
 "Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant": 1796086864.7634773,
@@ -4373,7 +4372,6 @@
 "Veridox raises $6.5m to help insurers take on AI fraud": 1796162479.962378,
 "Visa at UBS tech and ai conference: growth broadens beyond core cards": 1796158860.3573823,
 "Voice Code Bench joins the Open ASR Leaderboard": 1796248886.9300787,
-"Week Progress": 1796079659.433139,
 "What\u2019s next for Huawei\u2019s HarmonyOS after breaking the 100-million-device mark?": 1796212856.6959717,
 "Who Really Wants an AI Personal Assistant?": 1796220069.64857,
 "Why is Big Short\u2019s Michael Burry buying Chinese tech while staying bearish on Nvidia?": 1796166062.277239,
@@ -4386,5 +4384,5 @@
 "nCino Reports Surging Bank Demand for AI Tools as Adoption More Than Doubles": 1796184054.3097322,
 "\u2018Get a Grip!\u2019 David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI": 1796155280.1140947
 },
-"updated": 1796252449
+"updated": 1796256037
 }
