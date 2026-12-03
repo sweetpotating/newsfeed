@@ -497,6 +497,7 @@
 "1f6a0e2cff924670": 1792922482.6946476,
 "1f6a52f54a06279b": 1792533664.8108258,
 "1f7f7c9291b736a1": 1794600062.0409029,
+"1f8ed63560e7f5aa": 1796266847.1715405,
 "1f8ffc043210da06": 1795021258.486613,
 "1f9981de57006417": 1793923274.258275,
 "1fbf570637146a59": 1795096879.065799,
@@ -2090,6 +2091,7 @@
 "8139586a1ac12ba9": 1793260844.3853812,
 "81722883f22ceb2d": 1795687390.8467479,
 "81779b23afd361e3": 1792688463.321625,
+"817f096e867825e7": 1796266843.5203686,
 "81a176838c6102df": 1794488479.5143704,
 "81a1780bc0f08b89": 1792810849.57196,
 "81c74f335aaddc07": 1793332860.3288517,
@@ -3672,6 +3674,7 @@
 "ded537e4156178be": 1794823259.6188002,
 "ded9ffff64dadb19": 1792504849.4642122,
 "dee81de582129c0b": 1792584071.6612651,
+"df0487882762650a": 1796266843.5203686,
 "df26d5473c418f43": 1793397676.929794,
 "df3030dd9ca98a45": 1796144470.8319004,
 "df3edd720fe5b6ab": 1795435287.4480147,
@@ -4223,7 +4226,6 @@
 "AI: GPU KYC and the Correspondent Computing System": 1796151683.827426,
 "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost": 1796223693.0729825,
 "AWS Connects Merchants to Stripe and PayPal for AI Agent Checkouts": 1796151683.827426,
-"AWS Launches AI Agents That Predict Returns and Process Refunds": 1796090486.7353668,
 "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents": 1796205659.9042542,
 "AWS is making Anthropic Claude available on-premises for the first time": 1796137300.369107,
 "Accenture, Jio Bet $480 Mn to Sell Autonomous AI to US, European Giants": 1796216485.4598563,
@@ -4314,7 +4316,6 @@
 "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV": 1796112070.872718,
 "LoanPro builds AI agent for past-due borrowers on AgentCore": 1796230890.5678306,
 "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban": 1796230890.5678306,
-"Mastercard and Krungthai Bank expand agentic commerce with bank account payments": 1796090486.7353668,
 "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code": 1796108453.0310593,
 "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang": 1796220069.64857,
 "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder": 1796144470.831907,
@@ -4342,6 +4343,7 @@
 "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers": 1796223693.0729825,
 "OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats": 1796191287.8558652,
 "OpenAI is Struggling to Close a $20 Billion Funding Round: Report": 1796119294.2932565,
+"OpenAI reverses Cursor cutoff after new deal with SpaceX": 1796266847.1715434,
 "PRA and Lloyds chiefs raise encryption concerns": 1796140871.6162171,
 "Perplexity caught an autonomous AI hacker trying to steal tokens": 1796241666.1538925,
 "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof": 1796238053.816689,
@@ -4388,5 +4390,5 @@
 "nCino Reports Surging Bank Demand for AI Tools as Adoption More Than Doubles": 1796184054.3097322,
 "\u2018Get a Grip!\u2019 David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI": 1796155280.1140947
 },
-"updated": 1796263276
+"updated": 1796266847
 }
