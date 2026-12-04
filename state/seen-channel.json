@@ -3285,6 +3285,7 @@
 "c69c0c2fb4c5601e": 1794672056.2011561,
 "c6a175fac304ccfd": 1792807267.9247308,
 "c6abb68b78b3efe5": 1794729662.5236177,
+"c6b72c7d7a370b03": 1796356863.412789,
 "c6c12947bfa171e3": 1795028473.0808733,
 "c6c361c53bc4ce2d": 1794956465.072985,
 "c6d4f7a034f8eea9": 1795334460.0429354,
@@ -4246,6 +4247,7 @@
 "AI Providers Could Face Direct EU Financial Oversight": 1796320862.9569888,
 "AI Scrapers Drain Publisher Traffic as Antitrust Questions Mount": 1796205659.9042542,
 "AI minister advises Brits to open second bank account in case of cyber shutdown": 1796223693.0729825,
+"AI power shoppers will remain scant in 2027, but that\u2019s not stopping retailers": 1796356863.4127927,
 "AI software factories still need human help, says Sonar CEO Tariq Shaukat": 1796234477.8515944,
 "AI\u2019s hunger for memory chips is making smartphones even pricier in 2027": 1796284870.0654953,
 "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost": 1796223693.0729825,
@@ -4266,7 +4268,6 @@
 "Amazon bans AI toys that taught kids about bondage and finding knives": 1796317260.6863337,
 "Amid reorganization, Automattic buys an AI design tool for WordPress": 1796310044.6362023,
 "Analysis: Beyond Buffett and the Search for the Free Lunch": 1796335299.905699,
-"Analysts dispute claim that Anthropic \u2018does not like hiring Chinese people\u2019": 1796180482.9267278,
 "Anthropic Now Wants to Solve India's Local Problems": 1796302874.8248432,
 "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment": 1796216485.4598563,
 "Anthropic rises 8%, closing above $111.50 debut price": 1796335299.905699,
@@ -4299,7 +4300,6 @@
 "Compare the Market introduces agentic finance protocol to set rules for AI shopping": 1796310044.6362023,
 "Databricks New Funding Round Targets $232 Billion Valuation": 1796299266.7901824,
 "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks": 1796331687.5324938,
-"DeepSeek Updates DeepInfer Runtime and Docs for NVIDIA and Ascend 950 Paths": 1796180482.9267278,
 "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny": 1796202060.5223637,
 "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by \u2018Rogue\u2019 Zomato Engineers": 1796281284.5605567,
 "Dew\u2019s new web browser is an Arc alternative with AI agents": 1796313675.567654,
@@ -4318,7 +4318,6 @@
 "Google AI Vet Jeff Dean\u2019s Discovery Loop Raises $1.2 Billion": 1796248886.9300787,
 "Google tapped the studio behind Monument Valley for its new AI game-making tool": 1796320862.9569888,
 "Home Buyers Ask Zillow\u2019s AI First, Then Call a Real Estate Agent": 1796234477.8515944,
-"Houmo Lists ISSCC 2027 Paper on a 12nm 256 TOPS CIM-Centric SoC": 1796180482.9267278,
 "How Leave a Nest\u2019s CIO caught an outdated slide with his dot": 1796259682.4451709,
 "How Was Your BFCM?": 1796317260.6863337,
 "Huang explains why Nvidia banned Megaspeed in June 2025": 1796317260.6863337,
@@ -4333,7 +4332,6 @@
 "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning": 1796227268.9641058,
 "Introducing mid-conversation instructions in the Gemini API": 1796324471.8502426,
 "Intuit and OpenAI build NightFalcon to secure complex workflows": 1796310044.6362023,
-"Jensen Huang\u2019s opening statement to Congress": 1796180482.9267278,
 "Krungthai Bank, Mastercard team up on agentic commerce trial": 1796205659.9042542,
 "Launch global cards faster with Stripe\u2019s managed stablecoin card program": 1796252449.1452005,
 "Leading AI models are becoming increasingly difficult to monitor": 1796310044.6362023,
@@ -4372,7 +4370,6 @@
 "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof": 1796238053.816689,
 "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass": 1796202060.5223637,
 "Pune-Based Unbox Robotics Partners with Germany's BUDDE Group to Expand in Europe": 1796205659.9042542,
-"Quorum Signers: Built-In Multisig Wallets on EVM, Solana and Stellar": 1796184054.3097322,
 "Radisson Uses AI to Match Lower Hotel Rates Before Guests Book Elsewhere": 1796248886.9300787,
 "Resolvd Raises $7 Million for AI Agents That Police Hospital Supply Chain Costs": 1796346091.5716848,
 "Retailers See AI Shoppers but Still Can\u2019t Connect Visits to Sales": 1796187643.641515,
@@ -4409,9 +4406,7 @@
 "What\u2019s next for Huawei\u2019s HarmonyOS after breaking the 100-million-device mark?": 1796212856.6959717,
 "Who Really Wants an AI Personal Assistant?": 1796220069.64857,
 "Xiaomi opens robotics model that edits training scenes across multiple cameras": 1796284870.0654953,
-"Xpeng plans to sell Turing chips to rival automakers and robotics companies": 1796191287.8558652,
-"Zelos Says Its Advanced Defensive-Driving Suite Is Now Fully Onboard": 1796180482.9267278,
-"nCino Reports Surging Bank Demand for AI Tools as Adoption More Than Doubles": 1796184054.3097322
+"Xpeng plans to sell Turing chips to rival automakers and robotics companies": 1796191287.8558652
 },
-"updated": 1796353278
+"updated": 1796356863
 }
