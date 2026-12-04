@@ -195,6 +195,7 @@
 "0ca6fbe9d6e37090": 1795082472.6528733,
 "0cbb64dc33cad8d7": 1793984481.0235534,
 "0cc5f7114bdef2c2": 1794348052.1258607,
+"0cdfaa02b75fcca1": 1796349642.9630303,
 "0ceed7f33c1029e2": 1793869241.6042907,
 "0ceef4b235ec12c3": 1795309262.6838489,
 "0cfa0ce745a5e931": 1795514473.6871817,
@@ -1932,6 +1933,7 @@
 "76b6f08be76cf8c2": 1792692053.9726937,
 "76c0ca7297fd12e0": 1794661252.2605846,
 "76cc7ca6fb2076f1": 1795003262.7659748,
+"76e7aa519b198538": 1796349639.0462039,
 "76f2cba38da8b13c": 1793127667.0688617,
 "76f37ac5aab222ca": 1795039265.6852975,
 "7725bfa35506cee7": 1796328028.8707743,
@@ -4094,6 +4096,7 @@
 "f72de9c6ae674700": 1792490488.1039848,
 "f74c5bfa0de9c996": 1793797282.7156358,
 "f74f11fae08faea7": 1792530080.8306975,
+"f7509de44a25f6ef": 1796349639.0462039,
 "f754cabc2f8ef71d": 1794132050.0473506,
 "f756d6414dfc8481": 1792846836.7541661,
 "f7655bc54a460563": 1794423675.19605,
@@ -4319,7 +4322,6 @@
 "Google AI Vet Jeff Dean\u2019s Discovery Loop Raises $1.2 Billion": 1796248886.9300787,
 "Google tapped the studio behind Monument Valley for its new AI game-making tool": 1796320862.9569888,
 "Home Buyers Ask Zillow\u2019s AI First, Then Call a Real Estate Agent": 1796234477.8515944,
-"Hong Kong\u2019s children are befriending chatbots. Are we ready?": 1796176837.2490132,
 "Houmo Lists ISSCC 2027 Paper on a 12nm 256 TOPS CIM-Centric SoC": 1796180482.9267278,
 "How Leave a Nest\u2019s CIO caught an outdated slide with his dot": 1796259682.4451709,
 "How Was Your BFCM?": 1796317260.6863337,
@@ -4401,6 +4403,7 @@
 "The tech that defined 2026, according to Verge Staff": 1796230890.5678306,
 "Twilio\u2019s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era": 1796342492.0477786,
 "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon": 1796227268.9641058,
+"Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth": 1796349642.9630337,
 "Vibe-coding startups look to advertising for growth, but spam risks loom": 1796338884.1256044,
 "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs": 1796277686.1478183,
 "Voice Code Bench joins the Open ASR Leaderboard": 1796248886.9300787,
@@ -4412,5 +4415,5 @@
 "Zelos Says Its Advanced Defensive-Driving Suite Is Now Fully Onboard": 1796180482.9267278,
 "nCino Reports Surging Bank Demand for AI Tools as Adoption More Than Doubles": 1796184054.3097322
 },
-"updated": 1796346091
+"updated": 1796349642
 }
