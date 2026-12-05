@@ -259,6 +259,7 @@
 "10ea7589f03e636a": 1796367657.021708,
 "10ec233229b95e2e": 1792994440.3995197,
 "10f2506461496361": 1793707263.7327409,
+"10fbffe7916dd7c6": 1796443260.4732573,
 "110d986a84c6da18": 1792612846.557877,
 "111623f264c2b022": 1793620858.0422804,
 "1137ab957c438a72": 1794870055.554581,
@@ -1014,6 +1015,7 @@
 "3c73cbcf2b78a38a": 1796029285.5274823,
 "3c82c8a5f44f2da8": 1793732464.5384765,
 "3c97390ebc7e6bea": 1792670485.2259777,
+"3cb473c924d5df3c": 1796443260.4732573,
 "3ccac7747b543d4b": 1795132870.7120633,
 "3ccaf1e64a2b3518": 1793818890.119445,
 "3d01fdb19e4f84d2": 1796353278.3816264,
@@ -2450,6 +2452,7 @@
 "96ce34bc6b9d4f0c": 1793005294.2765334,
 "96d8ce1f1ef60731": 1793444487.062948,
 "96f574d33818acb3": 1794380464.445608,
+"9722634d69a03ee2": 1796443260.4732573,
 "9729256a912ecf2d": 1793376075.087431,
 "973ab454f6004f64": 1796389238.89931,
 "9752444867e3d35a": 1795460438.8648493,
@@ -4273,6 +4276,7 @@
 "Docusign\u2019s AI Reads Signed Contracts to Find Missed Savings": 1796432476.6251671,
 "DoorDash systems were hacked using \u2018automated AI tools\u2019": 1796392865.2053344,
 "Doubao Work Formally Opens AI Coworker to All Enterprise Customers": 1796284870.0654953,
+"Douyin Open Platform Releases Official douyin-open-cli and Agent Skill": 1796443260.4732623,
 "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China": 1796407264.9146137,
 "Evolving Pinecone: The AI Agent Sierra runs on": 1796335299.905699,
 "Expanding AI access for California\u2019s public servants": 1796403688.646047,
@@ -4310,6 +4314,7 @@
 "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips": 1796360449.0624218,
 "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model": 1796403688.646047,
 "Mistral AI applies language model architecture to vehicle crash physics": 1796310044.6362023,
+"ModelBest and OpenBMB Open-Source MiniCPM5-15B-A2.5B for On-Device Agents": 1796443260.4732623,
 "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model": 1796313675.567654,
 "NIQ and Similarweb Launch Agentic Commerce Measurement, Connecting AI Product Recommendations with Online Sales Insights": 1796306456.028135,
 "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases": 1796288477.9451706,
@@ -4354,6 +4359,7 @@
 "US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI": 1796436041.5464535,
 "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth": 1796349642.9630337,
 "Vibe-coding startups look to advertising for growth, but spam risks loom": 1796338884.1256044,
+"Visa Expands Payment Reach With AI and Commercial Partnerships": 1796443260.4732623,
 "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs": 1796277686.1478183,
 "Vouched adds Know Your Agent signals to FICO Marketplace": 1796400042.9404519,
 "Welcome Qwen 4: Cutting-edge intelligence on-device": 1796353278.38163,
@@ -4363,5 +4369,5 @@
 "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera": 1796371266.4845107,
 "Xiaomi opens robotics model that edits training scenes across multiple cameras": 1796284870.0654953
 },
-"updated": 1796439664
+"updated": 1796443260
 }
