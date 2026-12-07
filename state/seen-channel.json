@@ -502,6 +502,7 @@
 "211fbe8009a45ecd": 1795190464.0112984,
 "212d239b987554c0": 1795042881.0585666,
 "21557eaa69ea1dd1": 1794074471.8255296,
+"21811669dfc5d265": 1796623240.3425157,
 "2196d97e42e6597d": 1795208459.5167341,
 "219a8ccbe674d162": 1795431699.0784264,
 "21a1da938071a8ec": 1794988846.984552,
@@ -2704,7 +2705,6 @@
 "ac5a661efbfd509d": 1794340881.8314586,
 "ac69681cb87359b5": 1793433678.655187,
 "ac766d55611c9217": 1795791648.754078,
-"ac84627354f447e5": 1792731671.397277,
 "ac863390d70e4b7d": 1796464865.8739102,
 "ac948d8d6cc6a00a": 1795244464.09472,
 "aca214bcec34e331": 1793268069.783237,
@@ -2866,7 +2866,6 @@
 "b62fb89840d46b18": 1794402049.7808352,
 "b647ada26ff91c40": 1794484844.674435,
 "b64c35a1dccf9a50": 1795136459.5347953,
-"b673f79f1d9c2568": 1792731671.397277,
 "b686da68349e5f78": 1794348052.1258607,
 "b6a816d5cd2482d6": 1794423675.19605,
 "b6b73916eac66f7c": 1795186864.3488665,
@@ -4057,6 +4056,7 @@
 "India\u2019s Fintech Giants Gear Up for IPOs as AI Reshapes Banking | TWIF Asia & India": 1796616051.4938066,
 "Joint statement from OpenAI and Anthropic on recent advances in cryptography": 1796493668.877132,
 "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030": 1796547658.8042233,
+"LLM UI Smells & How to Avoid Them": 1796623240.3425186,
 "Less news coverage pushed Claude users to seek more voting guidance": 1796569273.2801132,
 "Migu Music Formally Launches MGC Music Chinese-Style Model at China AI Conference": 1796544042.8389392,
 "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half": 1796479255.410641,
@@ -4085,5 +4085,5 @@
 "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts": 1796497261.4231625,
 "\u2018Extreme panic\u2019 over \u2018code red\u2019 in crypto sector as assets lose US$200b on NSA warning": 1796450444.3554928
 },
-"updated": 1796619653
+"updated": 1796623240
 }
