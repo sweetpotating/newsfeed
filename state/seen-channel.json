@@ -3545,6 +3545,7 @@
 "e093bb0035b60f22": 1796079659.433133,
 "e09aa9a8dd804800": 1795446050.134469,
 "e0af2ae75ba52e22": 1795035636.5746973,
+"e0b441318785e603": 1796608841.8264124,
 "e0b84dac00138015": 1794222061.175691,
 "e0b918c4937dbd74": 1794124879.2776277,
 "e0d131c5664c67aa": 1795546848.817271,
@@ -4039,18 +4040,17 @@
 "Anthropic refuses to give the UK Parliament an unredacted METR safety report": 1796468457.9887497,
 "Apple could build an App Store for AI agents": 1796587239.249342,
 "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes": 1796590867.540311,
+"Banks Grow Weary Over Cost of AI-Powered Threat Protections": 1796608841.826415,
 "Block\u2019s BNPL Unit Afterpay Enters Consent Order Over Failures to Assess Borrowers\u2019 Ability to Repay": 1796598070.9518313,
 "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": 1796490051.7967741,
 "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)": 1796518829.966816,
 "Digital Health Insurer Antidote Raises $200M | Fundraises": 1796475659.775256,
-"Docusign\u2019s AI Reads Signed Contracts to Find Missed Savings": 1796432476.6251671,
 "DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers": 1796464865.8739128,
 "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes": 1796605276.4117577,
 "Douyin Open Platform Releases Official douyin-open-cli and Agent Skill": 1796443260.4732623,
 "Grand Theft Auto VI\u2019s lessons for Chinese gaming giants NetEase, Tencent": 1796439664.9458518,
 "Horizon Robotics Releases HoloMotion-2 Whole-Body Control Model With G1 Validation": 1796544042.8389392,
 "How to train your robot, with Odyssey CEO Oliver Cameron": 1796482858.5804827,
-"In new SEC filing, Nvidia faults its own bosses as Huang probe continues": 1796436041.5464535,
 "Joint statement from OpenAI and Anthropic on recent advances in cryptography": 1796493668.877132,
 "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030": 1796547658.8042233,
 "Less news coverage pushed Claude users to seek more voting guidance": 1796569273.2801132,
@@ -4071,7 +4071,6 @@
 "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents": 1796500875.0069246,
 "Tidal Is Building a Safe Haven From AI Music Slop": 1796562050.1767442,
 "Trade Wars Are Payments Wars": 1796601652.3776846,
-"US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI": 1796436041.5464535,
 "Verify, bound, revoke: The control loop for AI agents in finance": 1796468457.9887497,
 "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation": 1796594437.1647005,
 "Visa Closes $2.4B BioCatch Deal | Exits & Deep Reads": 1796562050.1767442,
@@ -4083,5 +4082,5 @@
 "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts": 1796497261.4231625,
 "\u2018Extreme panic\u2019 over \u2018code red\u2019 in crypto sector as assets lose US$200b on NSA warning": 1796450444.3554928
 },
-"updated": 1796605276
+"updated": 1796608841
 }
