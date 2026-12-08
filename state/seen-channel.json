@@ -549,6 +549,7 @@
 "23858db8b34eccf0": 1793818890.119445,
 "23ab5a8d86d88dfe": 1795611643.557428,
 "23b8a4cb708ded05": 1794351673.7629294,
+"23b8e7101af194e3": 1796727647.3425977,
 "23b94c697622500f": 1794261661.2247093,
 "23ccc9f6ca57bb2f": 1796677253.6188967,
 "23d7e1deb936f2be": 1794412888.3868732,
@@ -2242,6 +2243,7 @@
 "904a9ce277716ae0": 1796414436.4195893,
 "904b9ecdada78d99": 1795575636.4898524,
 "9054e1993b20b288": 1793728888.1131768,
+"9060bfdae5d3447c": 1796727647.3425977,
 "90663e918cfc0d6b": 1795046471.7222636,
 "908c0aacf237c8a1": 1793390458.6098428,
 "909a59bed6c80d7d": 1793401259.0842178,
@@ -4050,7 +4052,6 @@
 },
 "titles": {
 "'AI is Making Software Cheap, IT Firms Must Sell Something Else,' Says Nagarro's Anurag Sahay": 1796634047.854501,
-"1 agentic payments infrastructure | Mastercard": 1796554839.6851223,
 "ACI's Philip Bruno: 1 in 4 Online Shoppers Will Use AI Agents to Check out by the End of 2027": 1796641289.050008,
 "AI Encryption Threats Spark Panic Among Cyber Defenders": 1796677253.618902,
 "AI Giants Pledge Faster Shift to New Encryption Standards": 1796598070.9518313,
@@ -4083,6 +4084,7 @@
 "Dario Amodei Says US Must Pace AI Development and Tighten Export Controls": 1796659273.8707623,
 "DatologyAI Raises $100 Million to Build Enterprise AI Models": 1796670049.2130158,
 "DeepSeek takes stake in Shanghai robotics startup": 1796713279.345242,
+"Dell Technologies Opens Registrations for Agentic AI Buildathon": 1796727647.3426025,
 "Digits Launches the First Ledger-Harnessed Agents for SMB Accounting": 1796655676.6119869,
 "DoorDash Hands 90% of DashMart Purchasing to AI": 1796695258.8486037,
 "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes": 1796605276.4117577,
@@ -4094,6 +4096,7 @@
 "HCLTech Explores $500 Million AI and Deeptech Investment Fund: Report": 1796634047.854501,
 "Harness Adapters for All, Now!": 1796659273.8707623,
 "How HP is making tech support feel simple with AI": 1796688071.6457815,
+"Inco AI wants to speed up AI inference using, you guessed it, AI agents": 1796727647.3426025,
 "India\u2019s Fintech Giants Gear Up for IPOs as AI Reshapes Banking | TWIF Asia & India": 1796616051.4938066,
 "InfiX Releases Open-Weight MoE Model InfiX-V1 With PACE Training Paradigm": 1796630467.355761,
 "Instinct and DoorDash team up for agent-led deliveries": 1796688071.6457815,
@@ -4152,5 +4155,5 @@
 "Why you shouldn't blindly trust AI predictions from Silicon Valley": 1796580041.2936747,
 "Youibot\u2019s Hong Kong IPO: How Its Robots Entered Semiconductor Factories": 1796724056.4155755
 },
-"updated": 1796724056
+"updated": 1796727647
 }
