@@ -3622,7 +3622,6 @@
 "e5216363af4c4246": 1793232056.8853798,
 "e5294349415e27b1": 1793721645.7400444,
 "e5296f461432b018": 1796133642.4589024,
-"e531b401d0243e7d": 1792814468.6259868,
 "e55b025db59f36f7": 1795118462.122893,
 "e5616083334b4a90": 1793804491.564513,
 "e56c4ff92a560325": 1794931269.761173,
@@ -3820,6 +3819,7 @@
 "f24078f8e6d313c6": 1795507294.1019452,
 "f249d82746abde07": 1796223693.0729768,
 "f253ef22774755f4": 1793736085.4833927,
+"f256f0bc0ba6ed92": 1796709645.514224,
 "f25cefe6020bb932": 1795532476.1792898,
 "f26f2a4dfd6b9b95": 1794852068.8415816,
 "f28f90d2895a812c": 1794358875.874617,
@@ -4053,7 +4053,6 @@
 "Alabbar on AI agents and meetings: \u201885% of your meetings are useless\u2019": 1796641289.050008,
 "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s": 1796698873.6312702,
 "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence": 1796662864.238367,
-"Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text": 1796533258.8429377,
 "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up": 1796551240.4832447,
 "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules": 1796662864.238367,
 "Apple could build an App Store for AI agents": 1796587239.249342,
@@ -4107,6 +4106,7 @@
 "OpenAI Tests Private Inference for Customers Wary of Sharing Data": 1796673684.9829733,
 "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO": 1796598070.9518313,
 "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations": 1796659273.8707623,
+"OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together": 1796709645.5142276,
 "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d": 1796644890.7614043,
 "Owning AI Infrastructure Won\u2019t Win Indian IT the Enterprise AI Budget": 1796644890.7614043,
 "Pangram's own CEO says people trust the AI detector more than they should": 1796558463.773684,
@@ -4135,5 +4135,5 @@
 "White House AI Approach Leaves Tech World Uncertain": 1796677253.618902,
 "Why you shouldn't blindly trust AI predictions from Silicon Valley": 1796580041.2936747
 },
-"updated": 1796702453
+"updated": 1796709645
 }
