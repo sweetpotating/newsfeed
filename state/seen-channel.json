@@ -1080,6 +1080,7 @@
 "42ec38a0e2b638bf": 1795482057.8535197,
 "42ff868d89171d96": 1796482847.3239923,
 "43069b545c119bfc": 1794074468.330152,
+"4310eb1e68a2948e": 1796691652.145206,
 "43497b4a64e315bb": 1793397676.929794,
 "434ad4c3fdda9ed9": 1796137300.3690994,
 "43514a57a2135df1": 1793959261.3111532,
@@ -3667,6 +3668,7 @@
 "e86b2e1ff4fb42ce": 1795096865.5242772,
 "e87b392cb2378110": 1793818877.284317,
 "e884d1655a0b9071": 1794330059.1950133,
+"e88b316aee12488e": 1796691646.7974627,
 "e897b4bb05999cfa": 1794207689.7432716,
 "e89f3b3dedacd2e9": 1795964447.7291584,
 "e8a32e5f6965cfa2": 1794927666.5245154,
@@ -3719,6 +3721,7 @@
 "eb19387d52f5a20d": 1793613653.1476583,
 "eb4a99bc1e9ccfbe": 1793811688.0904481,
 "eb5873f55e782521": 1793980873.272255,
+"eb718619b403ce9e": 1796691646.7974627,
 "eb7708c5f537ab79": 1793026852.0306826,
 "eb8cf1f971d13e98": 1796320862.9569838,
 "eb9b5a6dc641098d": 1793908892.6428735,
@@ -4047,6 +4050,7 @@
 "AI\u2019s cybersecurity concerns just keep on growing": 1796641289.050008,
 "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia": 1796670049.2130158,
 "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026": 1796619653.5012953,
+"Agents made less than 1% of holiday buys, Accenture Song CEO says, though shoppers trust chatbots": 1796691652.145209,
 "Alabbar on AI agents and meetings: \u201885% of your meetings are useless\u2019": 1796641289.050008,
 "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence": 1796662864.238367,
 "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text": 1796533258.8429377,
@@ -4063,7 +4067,6 @@
 "D-Robotics Outlines Sunrise 7 Chip Trio for First Half of 2027 at DDC 2026": 1796630467.355761,
 "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says": 1796619653.5012953,
 "Dario Amodei Says US Must Pace AI Development and Tighten Export Controls": 1796659273.8707623,
-"Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)": 1796518829.966816,
 "DatologyAI Raises $100 Million to Build Enterprise AI Models": 1796670049.2130158,
 "Digits Launches the First Ledger-Harnessed Agents for SMB Accounting": 1796655676.6119869,
 "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes": 1796605276.4117577,
@@ -4127,5 +4130,5 @@
 "White House AI Approach Leaves Tech World Uncertain": 1796677253.618902,
 "Why you shouldn't blindly trust AI predictions from Silicon Valley": 1796580041.2936747
 },
-"updated": 1796688071
+"updated": 1796691652
 }
