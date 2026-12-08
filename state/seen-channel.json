@@ -1585,7 +1585,6 @@
 "670665bb2da42335": 1793030485.3745852,
 "671f4751262b4627": 1793761252.3211908,
 "672400a4a73efc0d": 1793300471.3786504,
-"673a4a769b361cfd": 1792803687.309576,
 "674a5c645bf336be": 1795503649.9083555,
 "679822aed83213f0": 1794452482.3635287,
 "679cee5ea1466f1f": 1795042892.5925138,
@@ -2517,6 +2516,7 @@
 "a16db4d859572aaf": 1795014058.6930993,
 "a1714e72dce56da8": 1796655676.6119816,
 "a1765f446c5b64b5": 1793286042.73255,
+"a176a81620ad46e3": 1796695251.8736572,
 "a1772e4ffed89ed3": 1795629670.2213135,
 "a180c04ab4e82784": 1794481272.9590256,
 "a182160477d69596": 1794351673.7629294,
@@ -2654,6 +2654,7 @@
 "a910acb1845e843c": 1793012475.4989476,
 "a91a09e7aa15f755": 1792990861.5570424,
 "a92667754bb129c0": 1794200449.271221,
+"a941d232ddf26b17": 1796695258.8486001,
 "a94ea3d980e940c8": 1794693639.5482597,
 "a983df80f44acf5e": 1793545237.7925878,
 "a98763b80c842ad2": 1794322898.6690955,
@@ -3930,7 +3931,7 @@
 "f93567576105c713": 1793876458.834481,
 "f947c657814f4030": 1796673684.9829664,
 "f94bb101fed3a058": 1794016844.0983431,
-"f9744d2996f65a44": 1792803687.309576,
+"f97ee58103269a18": 1796695258.8486001,
 "f99d0b19f5cc5b7f": 1795176078.9454055,
 "f9a24c46515b2610": 1794816078.901783,
 "f9a7bea7fab85b7a": 1796374848.9231255,
@@ -4069,6 +4070,7 @@
 "Dario Amodei Says US Must Pace AI Development and Tighten Export Controls": 1796659273.8707623,
 "DatologyAI Raises $100 Million to Build Enterprise AI Models": 1796670049.2130158,
 "Digits Launches the First Ledger-Harnessed Agents for SMB Accounting": 1796655676.6119869,
+"DoorDash Hands 90% of DashMart Purchasing to AI": 1796695258.8486037,
 "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes": 1796605276.4117577,
 "Glia Says Reusable Authentication Will Speed Banking AI Adoption": 1796677253.618902,
 "Goldman Sachs Says AI Could Give Small Nations More Influence": 1796673684.9829733,
@@ -4118,6 +4120,7 @@
 "Suno wants to redefine what counts as AI-generated music with new label": 1796677253.618902,
 "Tech Giants Team Up to Make AI Data Portable": 1796680847.3019717,
 "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low": 1796644890.7614043,
+"The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)": 1796695258.8486037,
 "Tidal Is Building a Safe Haven From AI Music Slop": 1796562050.1767442,
 "Tidal is getting rid of 29 million AI songs nobody asked for": 1796655676.6119869,
 "ToltIQ brings AI-powered deal analysis to SmartRoom customers": 1796680847.3019717,
@@ -4130,5 +4133,5 @@
 "White House AI Approach Leaves Tech World Uncertain": 1796677253.618902,
 "Why you shouldn't blindly trust AI predictions from Silicon Valley": 1796580041.2936747
 },
-"updated": 1796691652
+"updated": 1796695258
 }
