@@ -1687,6 +1687,7 @@
 "6affbb1116b74ce3": 1794240062.866047,
 "6b0d6875b8449305": 1793365273.2183294,
 "6b0e667a74b4ec51": 1795604472.5216777,
+"6b22a0f6961360c9": 1796814054.955435,
 "6b30f0026eff2526": 1796245292.8373313,
 "6b3fcf9a4dfac0cd": 1793934075.7487707,
 "6b409afd01c6d342": 1795507294.1019452,
@@ -1927,6 +1928,7 @@
 "7960beed95a2f302": 1794445242.017984,
 "796217fe95e3c92e": 1793088045.7146132,
 "797053fd36040a15": 1793754062.5760012,
+"7989eef3fa0d39c3": 1796814054.955435,
 "79a0799496f09bf0": 1793142048.6956415,
 "79a6e6114db88a72": 1795006855.907413,
 "79abadd8725fbba9": 1796040030.2194226,
@@ -2193,6 +2195,7 @@
 "8a507a1b2ac58a2a": 1796173223.5569398,
 "8a50fb5fbaa54ff7": 1793289686.7562814,
 "8a555d0ec2150747": 1793635233.8520315,
+"8a72f929318c9400": 1796814054.955435,
 "8a78e947006b8ea4": 1795604472.5216777,
 "8a8318c4168270a2": 1793901653.3671246,
 "8a9b7b96208a7e6b": 1794344451.9615543,
@@ -2481,7 +2484,6 @@
 "9beabd4a8d1331e8": 1793732464.5384765,
 "9c0887d35882af41": 1795204868.2426667,
 "9c150b50d0923a33": 1796014839.7467895,
-"9c1bbdcdebca21e2": 1792926048.2315838,
 "9c331579e229757a": 1794254503.124871,
 "9c3862cdaf912db7": 1796122885.7689419,
 "9c4024fd060d0ced": 1795564858.203765,
@@ -4159,6 +4161,7 @@
 "Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography": 1796767275.8841608,
 "Anthropic tells companies to check whether simple code will do before building an AI agent": 1796738449.3339353,
 "Apple\u2019s robot HomeView may launch next year": 1796770860.3270078,
+"BHASHINI Partners With LIC to Bring Indic Language AI to Insurance": 1796814054.9554386,
 "Business of Payments - December 2026": 1796655676.6119869,
 "ByteDance Reshuffles Leadership to Quicken AI Development": 1796785279.2013175,
 "California Bill Would Put Safety Auditors Inside AI Labs": 1796760061.049821,
@@ -4168,6 +4171,7 @@
 "Chainalysis Acquires AI Startup Gen Labs to Monitor Agentic Payments": 1796770860.3270078,
 "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal": 1796662864.238367,
 "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing": 1796781648.4112444,
+"China won\u2019t achieve scale in memory chips for AI until at least 2028, research firm says": 1796814054.9554386,
 "China\u2019s AI wellness tech is looking overseas. Can it meet overseas standards?": 1796702453.9775207,
 "China\u2019s Hygon to unveil new GPU that rivals \u2018international mainstream\u2019 products": 1796785279.2013175,
 "Chinese CEO charged with conspiracy to divert Nvidia tech to China": 1796756489.478219,
@@ -4265,6 +4269,7 @@
 "Small Businesses Find Their Next Hire May Be an AI Agent": 1796641289.050008,
 "Suno wants to redefine what counts as AI-generated music with new label": 1796677253.618902,
 "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI": 1796720486.3812437,
+"TCS Selected to Build BIS' AI-Powered Digital Portal": 1796814054.9554386,
 "Tech Giants Team Up to Make AI Data Portable": 1796680847.3019717,
 "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low": 1796644890.7614043,
 "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files": 1796792483.5659237,
@@ -4286,5 +4291,5 @@
 "Youibot\u2019s Hong Kong IPO: How Its Robots Entered Semiconductor Factories": 1796724056.4155755,
 "\u2018Well, that\u2019s true, but\u2019: OpenAI president Greg Brockman says Meta\u2019s free Muse can\u2019t match the \u2018much more powerful model\u2019 behind ChatGPT\u2019s $20 Dots": 1796781648.4112444
 },
-"updated": 1796810483
+"updated": 1796814054
 }
