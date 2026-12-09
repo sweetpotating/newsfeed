@@ -62,6 +62,7 @@
 "0372d61d4166b563": 1794214844.4441354,
 "0372f306fc02f092": 1793689260.1513393,
 "037937d3025de5c7": 1796738449.3339272,
+"037939f226919376": 1796796077.100375,
 "037a4c46bee21382": 1795590058.3431277,
 "038fd92f94782191": 1795467683.6498945,
 "03959ac6e09954e9": 1796025644.555856,
@@ -177,7 +178,6 @@
 "0bac0867e4e4cdc3": 1794898869.4508805,
 "0bc1ec29fb0ec675": 1794290475.0111043,
 "0bc9ef2bb90154e9": 1796155266.8576276,
-"0bd000a70ac51bfe": 1792908044.437441,
 "0bd3f856ee36f336": 1796367669.4330919,
 "0bee4175886890f8": 1794520849.4624195,
 "0bf18a326c3d4bdb": 1795932022.889358,
@@ -510,6 +510,7 @@
 "20d6fe50ca272e4d": 1795086059.659375,
 "20d83e3c637b6696": 1796652053.0614343,
 "20ef24394bd7393a": 1794250846.8408992,
+"20f2b683d9f56c9d": 1796796071.2486277,
 "20f8f47c5b7db6fc": 1795107653.8291917,
 "20ff2247506a716f": 1794056477.1640983,
 "211574cce9482afb": 1794992474.2792068,
@@ -2308,6 +2309,7 @@
 "90ef4cfb62c4402d": 1796050844.935688,
 "9120f2da630297b3": 1796104859.792818,
 "91237f2a791bc256": 1795410081.2083948,
+"912cefea7dcfac70": 1796796071.2486277,
 "9143fa949d35022c": 1794873681.633083,
 "915d40f382e96716": 1796068845.7436972,
 "91648438fa8dec5a": 1794708047.904279,
@@ -3539,6 +3541,7 @@
 "db5f540b4a79a0cb": 1793991667.8729856,
 "db7aed03aba8d3b3": 1795525265.3579967,
 "db7bfaa01f96e01f": 1793901639.4225066,
+"db870b2f8f676e61": 1796796071.2486277,
 "db98bf59a6c7e420": 1793124052.5814314,
 "db9f63434170b51b": 1796425244.8097398,
 "dbadbd1448c51448": 1796641289.0500016,
@@ -4204,7 +4207,6 @@
 "Join Google and Kaggle\u2019s new AI Evaluation Intensive": 1796673684.9829733,
 "Kora Security Raises $20 Million Seed Round for AI Cyber Defense": 1796778059.5183737,
 "Kora Security raises $20M to run AI agents for security teams": 1796662864.238367,
-"LLM UI Smells & How to Avoid Them": 1796623240.3425186,
 "LLMs are driving Lisp OS experimentation": 1796752895.5875077,
 "Latin America and the Caribbean Home to Six of the World's 15 Fastest-Growing AI Builder Markets, Visa Research Finds": 1796770860.3270078,
 "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations": 1796763654.42138,
@@ -4271,6 +4273,7 @@
 "Tide Assist lets small business owners and staff share one AI agent": 1796760061.049821,
 "ToltIQ brings AI-powered deal analysis to SmartRoom customers": 1796680847.3019717,
 "US AI cracks: why foreign investors are warming to China\u2019s tech sector again": 1796792483.5659237,
+"US Congress to weigh 2027 defence bill plugging China AI chip export loopholes": 1796796077.100378,
 "US-China AI race won\u2019t be won by whoever creates more dependence": 1796634047.854501,
 "Vance says Jensen Huang hearing shows Congress should strengthen export controls": 1796673684.9829733,
 "Welcome to the age of AI paranoia": 1796648445.7473829,
@@ -4280,5 +4283,5 @@
 "Youibot\u2019s Hong Kong IPO: How Its Robots Entered Semiconductor Factories": 1796724056.4155755,
 "\u2018Well, that\u2019s true, but\u2019: OpenAI president Greg Brockman says Meta\u2019s free Muse can\u2019t match the \u2018much more powerful model\u2019 behind ChatGPT\u2019s $20 Dots": 1796781648.4112444
 },
-"updated": 1796792483
+"updated": 1796796077
 }
