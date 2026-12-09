@@ -1,45 +1,45 @@
 {
-"generated": 1796688111,
+"generated": 1796774518,
 "posts": [
 {
-"text": "🌐 AI Industry\n<b><a href=\"https://thefnn.com/p/no-need-for-speed-twif-africa\">No Need for Speed | TWIF Africa</a></b>\n<i>This Week in Fintech (Nik Milanović) · ✍️ Expert analysis · 6h ago</i>\n\n• Ghana banking hacks and payment platform Payd&#x27;s float shortage illustrate risks of prioritizing speed over infrastructure stability.\n• Both incidents underscore that rapid fintech expansion requires robust operational foundations before scaling.\n• Security and liquidity management must precede growth ambitions in emerging markets.\n\n<a href=\"https://thefnn.com/p/no-need-for-speed-twif-africa\">Read more →</a>",
-"photo": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b52e6b5d-3d3e-4b54-b5a0-0173c8e334fb/pexels-lekepov-2044219506-40703986.jpg?t=1796454399"
+"text": "🌐 AI Industry\n<b><a href=\"https://thefnn.com/p/panic-at-the-crypto-this-week-in-fraud\">Panic! At the Crypto | This Week in Fraud</a></b>\n<i>This Week in Fintech (Nik Milanović) · ✍️ Expert analysis · 7h ago</i>\n\n• Article lacks sufficient detail to extract specific AI-related takeaways from the provided blurb.\n• Headline suggests coverage of cryptocurrency fraud issues.\n• Rented robot fingers mentioned but context unclear.\n\n<a href=\"https://thefnn.com/p/panic-at-the-crypto-this-week-in-fraud\">Read more →</a>",
+"photo": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c29e6259-e948-4770-91cb-1195000c6002/upload_5184f0a8de87c28d.jpg?t=1796750221"
 },
 {
-"text": "🌐 AI Industry\n<b><a href=\"https://thefnn.com/p/india-s-fintech-giants-gear-up-for-ipos-as-ai-reshapes-banking-twif-asia-india\">India’s Fintech Giants Gear Up for IPOs as AI Reshapes Banking | TWIF Asia &amp; India</a></b>\n<i>This Week in Fintech (Nik Milanović) · ✍️ Expert analysis · 20h ago</i>\n\n• Indian fintech companies are preparing IPO launches amid AI-driven transformations in banking sector.\n• Digital payments scaling represents significant market consolidation and maturation in Asia.\n• AI is reshaping traditional banking models, prompting fintech firms to go public for capital.\n\n<a href=\"https://thefnn.com/p/india-s-fintech-giants-gear-up-for-ipos-as-ai-reshapes-banking-twif-asia-india\">Read more →</a>",
-"photo": "https://images.unsplash.com/photo-1584421667511-c3ddda390f39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0ODM4NTF8MHwxfHNlYXJjaHwxNTV8fGluZGlhfGVufDB8fHx8MTc5NjU5NTM5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=beehiiv&utm_medium=referral"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">A web app for running live transcription through Cohere Transcribe 2</a></b>\n<i>Simon Willison · 🟧 Claude · 2h ago</i>\n\n• Cohere released Transcribe 2 speech-to-text models under Apache 2.0 license with full and lightweight variants.\n• A live transcription web app demonstrates Transcribe 2&#x27;s capabilities with help from Claude integration.\n• Open-source licensing enables developers to build real-time transcription applications.\n\n<a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">Read more →</a>",
-"photo": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/\">Tech Giants Team Up to Make AI Data Portable</a></b>\n<i>PYMNTS · 🟢 ChatGPT · 2h ago</i>\n\n• Nvidia, OpenAI, Microsoft, and Notion are developing standards for portable AI data across agents.\n• New standards will prevent users from losing context when switching between different AI agents.\n• Collaboration focuses on interoperability to reduce vendor lock-in in multi-agent systems.\n\n📰 <i>Also covered by: The Verge – AI, The Next Web</i>\n\n<a href=\"https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/\">Read more →</a>",
-"photo": "https://www.pymnts.com/wp-content/uploads/2026/12/Notion-xxx1.jpeg?w=457"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/\">US intelligence wants new limits on AI research that could one day help crack the internet&#x27;s encryption</a></b>\n<i>The Decoder · 🟧 Claude · 🟢 ChatGPT · 14h ago</i>\n\n• NSA is considering restrictions on AI-assisted cryptography research after rapid progress on encryption-breaking methods.\n• Anthropic, OpenAI, and Google reported unexpectedly fast advances in mathematical methods threatening current encryption.\n• No immediate threat exists but preemptive governance of AI capabilities is under consideration.\n\n<a href=\"https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/\">Anthropic CEO Amodei says an investor used &quot;mafia-style threats&quot; to fight state safety rules</a></b>\n<i>The Decoder · 🟧 Claude · 7h ago</i>\n\n• Anthropic CEO Dario Amodei claims an investor made mafia-style threats to oppose California&#x27;s SB 1047.\n• Anthropic pursued regulatory compromise despite investor pressure and criticism from both regulation opponents and safety advocates.\n• Disagreement emerged over company positioning on state AI safety rules.\n\n<a href=\"https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder\">Most Claude Models Did Not Need Supercomputer for Training</a></b>\n<i>Analytics India Magazine · 🟧 Claude · 🌏 Asia · 12h ago</i>\n\n• Most Claude models did not require supercomputer-scale training, challenging frontier AI definitions.\n• Disclosure impacts AI regulation interpretation, particularly California&#x27;s SB 53 compute threshold.\n• Training compute requirements below 10²⁶ FLOPs redefine what constitutes frontier models.\n\n<a href=\"https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder\">Read more →</a>",
-"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768893648878-4c2b7aa2-7f94-49d8-a58e-16a02900398f-7yvoun.webp"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://simonwillison.net/2026/Dec/7/llm-ui-smells/\">LLM UI Smells &amp; How to Avoid Them</a></b>\n<i>Simon Willison · 🟧 Claude · 18h ago</i>\n\n• Common linguistic patterns in LLM-generated UI copy include predictable phrases like &quot;worth naming&quot; and list structures.\n• Overreliance on AI design tools produces recognizable stylistic tells in user interfaces.\n• Identifying and avoiding LLM clichés improves UI quality and authenticity.\n\n<a href=\"https://simonwillison.net/2026/Dec/7/llm-ui-smells/\">Read more →</a>",
+"text": "🤖 AI Platform\n<b><a href=\"https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\">Anthropic restricts Claude AI models from being used to break cryptography</a></b>\n<i>CNBC Tech · 🟧 Claude · 🟢 ChatGPT · 4h ago</i>\n\n• Anthropic restricted Claude models from being used to break cryptography systems.\n• OpenAI and Anthropic previously found weaknesses in internet-protecting cryptography.\n• Restriction represents proactive safety measure against misuse of AI capabilities.\n\n📰 <i>Also covered by: PYMNTS, The Verge – AI, The Decoder</i>\n\n<a href=\"https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\">OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</a></b>\n<i>TechCrunch AI · 🟢 ChatGPT · 8h ago</i>\n\n• OpenAI is seeking dismissal of school shooting lawsuits and denies legal responsibility.\n• Federal judge rejected OpenAI&#x27;s attempt to seal ChatGPT conversation excerpts from public record.\n• Case proceeds with transparency after seal bid failure.\n\n<a href=\"https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\">Read more →</a>",
+"text": "🤖 AI Platform\n<b><a href=\"https://openai.com/index/vulnerability-response-with-ai\">Scaling a coordinated response to critical vulnerabilities</a></b>\n<i>OpenAI News · 🟢 ChatGPT · 📣 Official · 6h ago</i>\n\n• OpenAI uses Codex to coordinate responses to critical software vulnerabilities.\n• System assesses risks across products and tests defenses before patches release.\n• Approach enables faster, coordinated vulnerability response coordination.\n\n<a href=\"https://openai.com/index/vulnerability-response-with-ai\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\">OpenAI’s chief scientist: “We must establish a stopping point”</a></b>\n<i>MIT Tech Review – AI · 🟢 ChatGPT · 12h ago</i>\n\n• OpenAI chief scientist Jakub Pachocki warns about entering an AI arms race without governance safeguards.\n• Unchecked development competition poses significant risks requiring established stopping points.\n• His concern level about AI futures has increased over time.\n\n<a href=\"https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\">Read more →</a>",
-"photo": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840"
+"text": "🤖 AI Platform\n<b><a href=\"https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\">Perplexity builds and secures AI search with Codex and Daybreak</a></b>\n<i>OpenAI News · 🟢 ChatGPT · 📣 Official · 16h ago</i>\n\n• Perplexity integrated GPT-6 Astra and Sol models for complex user tasks.\n• Company uses Codex and Daybreak for internal software development.\n• Builds AI search with focus on security and coordination tools.\n\n<a href=\"https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\">Read more →</a>",
+"photo": null
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://openai.com/index/millennium-expands-openai-access\">Millennium expands access to OpenAI models and expertise</a></b>\n<i>OpenAI News · 🟢 ChatGPT · 📣 Official · 19h ago</i>\n\n• Millennium signed multiyear agreement to expand access to ChatGPT and Codex.\n• OpenAI engineers will continue collaborating with Millennium&#x27;s teams.\n• Represents enterprise partnership expanding model availability.\n\n<a href=\"https://openai.com/index/millennium-expands-openai-access\">Read more →</a>",
+"photo": null
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291\">LLMs are driving Lisp OS experimentation</a></b>\n<i>The Register – AI/ML · 🟧 Claude · 6h ago</i>\n\n• Claude and other LLMs are enabling experimentation with Lisp OS projects.\n• Addresses unconventional computing approaches beyond mainstream AI applications.\n• Demonstrates alternative uses for LLM capabilities in systems development.\n\n<a href=\"https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291\">Read more →</a>",
+"photo": "https://image.theregister.com/?imageId=5315305&width=800"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/\">Introducing Nano Banana 3 and a fresh new image experience in Gemini</a></b>\n<i>Google – Gemini · 🔵 Gemini · 📣 Official · 7h ago</i>\n\n• Google introduced Nano Banana 3 within Gemini platform.\n• Update includes fresh image experience features.\n• Specific details limited; YouTube demonstration available for reference.\n\n📰 <i>Also covered by: Ars Technica – AI, The Verge – AI, Wired – AI</i>\n\n<a href=\"https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/\">Read more →</a>",
+"photo": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\">See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</a></b>\n<i>Google – The Keyword (AI) · 🔵 Gemini · 📣 Official · 7h ago</i>\n\n• Google Analytics added Ask Advisor feature with Gemini integration.\n• Allows conversational analysis of 2026 performance data for 2027 planning.\n• Provides conversational insights to diagnose analytics performance.\n\n<a href=\"https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\">Read more →</a>",
+"photo": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/\">Anthropic tells companies to check whether simple code will do before building an AI agent</a></b>\n<i>The Decoder · 🟧 Claude · 10h ago</i>\n\n• Anthropic recommends evaluating simple code solutions before building AI agents.\n• Agent deployment requires weeks for security reviews and approvals beyond prototyping.\n• Company published five-phase production process guide based on customer experience.\n\n<a href=\"https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark\">AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on AI Models</a></b>\n<i>Analytics India Magazine · 🟧 Claude · 🌏 Asia · 14h ago</i>\n\n• AIM Research benchmarked 19 AI tokenizers on 12 Indian languages.\n• Claude costs 2.82x more tokens for Indian languages versus English.\n• Chariot Indic Shift most efficient at 1.17x English token cost.\n\n<a href=\"https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark\">Read more →</a>",
+"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/indic-token-tax/hero-mosaic.png"
 }
 ]
 }
