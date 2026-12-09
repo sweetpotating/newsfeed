@@ -352,7 +352,6 @@
 "173e2783d57bec0a": 1794844877.5354748,
 "174388d62ecf7b29": 1793282495.7145445,
 "1758535ac6be3e6b": 1793044887.679039,
-"1760517ccf4baf63": 1792900850.5428588,
 "17662738ce304388": 1796752878.9756944,
 "176aac65f2b00f34": 1793185284.950253,
 "17746e38fd1bbd76": 1794236476.0895865,
@@ -1421,11 +1420,11 @@
 "5a5d7b3b85259291": 1795006845.5806003,
 "5a6d6415ec595fb3": 1794646846.3316317,
 "5a7623e87e5a2b97": 1794531670.9442582,
-"5a886eeb9cafb65d": 1792900844.18529,
 "5a8fd522dc2ec2d9": 1794520837.1627133,
 "5a90ee79d51c3d1b": 1793822493.2647474,
 "5aa5e9d713977737": 1793224870.9615343,
 "5ade8b4886ffafab": 1794391277.6739137,
+"5adeb104bcec7d96": 1796788873.0377436,
 "5ae44d23e14120c9": 1793206865.1432414,
 "5ae9ec28c5b36428": 1794265276.148046,
 "5af59d9a2537f632": 1795698074.6554005,
@@ -2982,7 +2981,6 @@
 "b90e005d196c2565": 1792998080.9411302,
 "b911e5eef78c277b": 1794582054.0493991,
 "b95fe6be452a5748": 1794348040.5461268,
-"b9648e9820457ca8": 1792900850.5428588,
 "b9af262610b04488": 1796299266.7901762,
 "b9b267c47119db57": 1796158844.6358914,
 "b9b6f9d0c61c36a2": 1793516453.3755972,
@@ -4176,6 +4174,7 @@
 "Earshot: speech to text that stays on your device": 1796770860.3270078,
 "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media": 1796720486.3812437,
 "Enterprises Got Serious About Putting AI to Work in 2026: 14 Deployments That Prove It": 1796734860.0937552,
+"Fintech: $600MM+ revenue OakNorth goes after US business banking": 1796788873.0377493,
 "From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026": 1796720486.3812437,
 "Glia Says Reusable Authentication Will Speed Banking AI Adoption": 1796677253.618902,
 "GoCardless, helloBill bring agentic payments to UK bills": 1796731269.4486182,
@@ -4187,7 +4186,6 @@
 "How HP is making tech support feel simple with AI": 1796688071.6457815,
 "IProov brings human accountability to high-risk AI agent actions": 1796738449.3339353,
 "Inco AI wants to speed up AI inference using, you guessed it, AI agents": 1796727647.3426025,
-"India\u2019s Fintech Giants Gear Up for IPOs as AI Reshapes Banking | TWIF Asia & India": 1796616051.4938066,
 "InfiX Releases Open-Weight MoE Model InfiX-V1 With PACE Training Paradigm": 1796630467.355761,
 "Infosys Partners With Belgium's TITAN Group on AI Transformation": 1796734860.0937552,
 "Instinct and DoorDash team up for agent-led deliveries": 1796688071.6457815,
@@ -4273,5 +4271,5 @@
 "Youibot\u2019s Hong Kong IPO: How Its Robots Entered Semiconductor Factories": 1796724056.4155755,
 "\u2018Well, that\u2019s true, but\u2019: OpenAI president Greg Brockman says Meta\u2019s free Muse can\u2019t match the \u2018much more powerful model\u2019 behind ChatGPT\u2019s $20 Dots": 1796781648.4112444
 },
-"updated": 1796785279
+"updated": 1796788873
 }
