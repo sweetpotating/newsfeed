@@ -476,7 +476,9 @@
 "1ed78d5e817fc0cd": 1796547658.8042207,
 "1ed914a63a3a11a8": 1794967260.08131,
 "1ed997aad1a733ef": 1795215651.0503788,
+"1edd7da81253ddc0": 1796965238.6484165,
 "1ee6ccf60928940f": 1795197642.2389634,
+"1f128c4dd77e046b": 1796965238.6484165,
 "1f13016e68d49c91": 1793883649.6894572,
 "1f1870ac6d843184": 1794848486.520683,
 "1f2a6841015e7018": 1793980862.796836,
@@ -2436,7 +2438,6 @@
 "94e1925493f4c6d4": 1796259682.4451644,
 "94ed6855d64a8d10": 1796428883.8697488,
 "9502dfe3babffafe": 1793962857.9962397,
-"9517372005103121": 1793073679.108665,
 "95189256059f9398": 1793649655.3159661,
 "9528aedc90b3296d": 1795608068.0830617,
 "952f541fcede0c19": 1796378477.3242412,
@@ -4228,6 +4229,7 @@
 "7 ways to take the stress out of wedding planning with Gemini": 1796835673.2581244,
 "A day with Meta\u2019s Muse: personal AI agent has promise, but at a privacy price": 1796907681.6679542,
 "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track": 1796871673.0439343,
+"ACI Worldwide (ACIW) Launches AI Shopping Tool For Merchants": 1796965238.6484196,
 "ACI Worldwide launches agentic commerce suite for AI purchases": 1796821277.8616054,
 "AI Startups Are Racing to Build a \u2018Harness\u2019 for Your Creative Apps": 1796914892.3870633,
 "AI Writes the Code. Who\u2019s Securing It? Findings from the 2026 State of AI in AppSec Report": 1796947278.7571023,
@@ -4270,7 +4272,6 @@
 "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027": 1796958041.6816986,
 "Democrats Turn Their Sights on Trump's Crypto Ventures": 1796900456.4648082,
 "Fig Founder Raises $41 Million to Challenge Salesforce and SAP With AI": 1796853674.9127104,
-"Fintech: $600MM+ revenue OakNorth goes after US business banking": 1796788873.0377493,
 "Fintech\u2019s Next Battle | TWIF Latin America": 1796835673.2581244,
 "Former OpenAI COO Brad Lightcap Seeks $300 Million to Solve AI\u2019s Power Bottleneck": 1796835673.2581244,
 "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips": 1796889673.37284,
@@ -4401,6 +4402,7 @@
 "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China": 1796868050.5925975,
 "Visa (V) Powers New AI Agent Payments Layer": 1796835673.2581244,
 "Visa survey: APAC shoppers hesitate to let AI agents pay": 1796900456.4648082,
+"Voice AI Started Speaking India's Language in 2026": 1796965238.6484196,
 "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds": 1796900456.4648082,
 "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections": 1796821277.8616054,
 "We\u2019re co-designing an AI research assistant for policymakers.": 1796839265.335099,
@@ -4420,5 +4422,5 @@
 "Xiaomi\u2019s MiMiMo study improves AI agent scores with 0.74% more parameters": 1796904082.265463,
 "You can now ask Gemini for Home to remember things you might forget": 1796914892.3870633
 },
-"updated": 1796961662
+"updated": 1796965238
 }
