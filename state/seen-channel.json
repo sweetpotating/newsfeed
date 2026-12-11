@@ -1080,7 +1080,6 @@
 "3f9c04ef317e6792": 1795046471.7222636,
 "3f9e251d43eb3881": 1796688071.6457767,
 "3fb0a95b7c9b16cf": 1796014844.6802201,
-"3fe22f5f1bc814dd": 1793066471.3986363,
 "4001ac8891d37afe": 1796457668.6316824,
 "4041bed02a601908": 1796284870.0654893,
 "405df985e4846e6a": 1793836853.6650028,
@@ -1343,7 +1342,6 @@
 "51a44d1d2297d537": 1793934062.608031,
 "51a84b54addeeb58": 1795183280.2074625,
 "51a8f0d9fdf9afaf": 1795694476.715523,
-"51b6dc021077f16c": 1793066471.3986363,
 "51cfb5749414cd59": 1796050858.421578,
 "51ebdb176d51c45b": 1796072485.8948672,
 "5201e32eaba21e5b": 1795687390.8467479,
@@ -2309,7 +2307,6 @@
 "8e2da98522ec79f1": 1794502843.5308235,
 "8e304cf3f9af8d86": 1796612455.834003,
 "8e3494b1bd556d51": 1793314871.0537257,
-"8e38f6dae845cf1d": 1793066475.2399719,
 "8e4104a923ec61a4": 1794423686.3469925,
 "8e43e73a69887cda": 1796612460.5743904,
 "8e67a241c0cf3b18": 1795460453.2252693,
@@ -2720,6 +2717,7 @@
 "a513c3b2bdeaedaa": 1794934894.502341,
 "a5203edeaa746295": 1795082472.6528733,
 "a5235ff755718710": 1796029285.5274823,
+"a53a8863a9a7ad36": 1796954481.0087707,
 "a54230d73ef3c97f": 1793736085.4833927,
 "a5443ffebb3e8732": 1795201241.0063956,
 "a551757687778902": 1793178062.2845435,
@@ -4120,7 +4118,6 @@
 "f9e7612fce2281c3": 1793754048.1661274,
 "f9f788924ea23690": 1794772872.9747858,
 "fa187caa1e3dc23b": 1793275260.8681006,
-"fa1b694d89daf650": 1793066471.3986363,
 "fa20b03d54383961": 1796677242.7262676,
 "fa239ab50f6bb404": 1796562050.1767402,
 "fa25a414c5f6ac86": 1795525274.4039366,
@@ -4254,7 +4251,6 @@
 "ByteDance Reshuffles Leadership to Quicken AI Development": 1796785279.2013175,
 "Can Your Agent's Memory Find the Answer? Introducing recall-eval": 1796828464.0146024,
 "Chariot Open-Sources Indic Shift to Reduce Token Use Across 22 Indian Languages": 1796889673.37284,
-"ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing": 1796781648.4112444,
 "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US": 1796839265.335099,
 "China won\u2019t achieve scale in memory chips for AI until at least 2028, research firm says": 1796814054.9554386,
 "China\u2019s Hygon to unveil new GPU that rivals \u2018international mainstream\u2019 products": 1796785279.2013175,
@@ -4384,6 +4380,7 @@
 "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded": 1796824877.737275,
 "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model": 1796936484.7651947,
 "The Open Data Behind Nemotron Models": 1796932869.9810405,
+"The Real Questions About America\u2019s Chip War With China Are Getting Lost in the Nvidia Spectacle": 1796954481.0087745,
 "The Robot Race is No Longer About Who Builds the Best Demo": 1796875240.4067125,
 "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too": 1796824877.737275,
 "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem": 1796810483.393931,
@@ -4413,8 +4410,7 @@
 "World Mechanics launches with $30 million to peer inside the AI that powers robots": 1796868050.5925975,
 "Xiaomi Details MiMiMo Looped Language Model Technique Aimed at Upcoming MiMo-V3": 1796868050.5925975,
 "Xiaomi\u2019s MiMiMo study improves AI agent scores with 0.74% more parameters": 1796904082.265463,
-"You can now ask Gemini for Home to remember things you might forget": 1796914892.3870633,
-"\u2018Well, that\u2019s true, but\u2019: OpenAI president Greg Brockman says Meta\u2019s free Muse can\u2019t match the \u2018much more powerful model\u2019 behind ChatGPT\u2019s $20 Dots": 1796781648.4112444
+"You can now ask Gemini for Home to remember things you might forget": 1796914892.3870633
 },
-"updated": 1796950863
+"updated": 1796954481
 }
