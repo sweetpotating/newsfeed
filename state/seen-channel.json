@@ -349,6 +349,7 @@
 "173e2783d57bec0a": 1794844877.5354748,
 "174388d62ecf7b29": 1793282495.7145445,
 "174956e87be22175": 1797098443.612042,
+"17590cf36ef8f6a0": 1797134459.677064,
 "17662738ce304388": 1796752878.9756944,
 "17746e38fd1bbd76": 1794236476.0895865,
 "17792222f0c0afd8": 1796850082.7421644,
@@ -596,7 +597,6 @@
 "25ae0873f75e5e48": 1795086070.995515,
 "25cc4c9bb2e3e7e5": 1793386864.5187855,
 "25d0a8c9a0daad3e": 1795528856.6154807,
-"25e1db5b2411387a": 1793246459.2828686,
 "25f52dba8e535037": 1795424484.281591,
 "25ff0d7ae200df80": 1796677253.6188967,
 "26005cd2c688a9cc": 1796828464.014597,
@@ -4171,6 +4171,7 @@
 "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing": 1796994059.2609346,
 "OpenAI Drives Hardware Push Into Shanghai With New Supply Chain Entity": 1796994059.2609346,
 "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound": 1797033735.602228,
+"OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price": 1797134459.6770666,
 "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model": 1797019265.9899144,
 "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts": 1797102080.7915804,
 "OpenAI establishes first China subsidiary in Shanghai for supply chain and hardware business": 1796979656.5500145,
@@ -4217,5 +4218,5 @@
 "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding": 1796997667.8653893,
 "aiXcoder Open-Sources aiXdecision-4B, a 4B Decision Model for Software Engineering Agents": 1797062469.4534671
 },
-"updated": 1797130857
+"updated": 1797134459
 }
