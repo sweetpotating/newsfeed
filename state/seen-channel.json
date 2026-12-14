@@ -295,6 +295,7 @@
 "1493ab42f092f91b": 1794898882.5229442,
 "1497692d1e6c71c7": 1794409265.4644518,
 "149e9748a79a1706": 1796058073.4548814,
+"14a31cf191332452": 1797224446.9599793,
 "14a42bf7667e4beb": 1795208474.6495907,
 "14b847c4c29f1157": 1795536050.1198606,
 "14c07dfd73ab5f51": 1794301266.9647367,
@@ -2007,7 +2008,6 @@
 "819f28e69b8a52d5": 1796493668.8771276,
 "81a176838c6102df": 1794488479.5143704,
 "81c273cd0024153f": 1796853674.9127018,
-"81c74f335aaddc07": 1793332860.3288517,
 "81ec587dedb95dfc": 1795723247.2206736,
 "81fd5126870dc5a6": 1796104864.3645558,
 "821207bbd38f582e": 1795608068.0830617,
@@ -3664,6 +3664,7 @@
 "ea86a1beac141dee": 1796338884.125599,
 "ea927bba19898b68": 1793790068.826647,
 "ea9365aaf40a5383": 1796839265.3350914,
+"ea9f3e0c2aed6173": 1797224446.9599793,
 "eaa5641d53afb2e6": 1796050858.421578,
 "eaac166382a2867f": 1796284870.0654893,
 "eab2971cb51256bc": 1796086859.1196854,
@@ -4026,6 +4027,7 @@
 "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI": 1797130857.4179718,
 "Computer Prices Jump 10.5% Amid Rising AI Demand": 1797210049.4175909,
 "DeepSeek Harness Releases v0.3.0-rc.1 Pre-Release With Code Review, Connectors and IM Plugin": 1797130857.4179718,
+"Enterprise AI Agents Had Their Breakout Year. Now Comes the Hard Part": 1797224446.959982,
 "Equifax Closes $750M Deal for Mexican Credit Bureau | Exits & Deep Reads": 1797166877.3668137,
 "Europe is betting on homegrown energy startups to power its AI ambitions": 1797066061.9442677,
 "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers": 1797102080.7915804,
@@ -4063,6 +4065,7 @@
 "Researchers derailed AI cyberattacks with video games": 1797105675.7009404,
 "Rogo Lands $400M for Wall Street AI | Fundraises": 1797080434.1697059,
 "Shanghai Innovation Institute Open-Sources ETA0-27B Embodied Agent Model for Robot Control": 1797148870.8964217,
+"Sleighing the Fundraise | TWIF Asia & India": 1797224446.959982,
 "There\u2019s more to the AI viking slop that\u2019s circulating the internet": 1797181277.073572,
 "Tipalti Report Finds Finance AI Use Is Widespread, but Teams Are Still Defining AI\u2019s Limits": 1797069648.0068803,
 "Visa Reports 15% Jump in Black Friday Fraud Attempts": 1797210049.4175909,
@@ -4076,5 +4079,5 @@
 "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)": 1797210049.4175909,
 "\ud83e\udde0 Kalshi asks the Supreme Court to wait": 1797170467.7541633
 },
-"updated": 1797220839
+"updated": 1797224446
 }
