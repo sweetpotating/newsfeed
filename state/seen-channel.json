@@ -174,7 +174,6 @@
 "0c3e4fb2cdc57275": 1796054479.8910127,
 "0c4b1d191aa42a79": 1796043637.1666527,
 "0c5b42ad177b3b93": 1794531659.8799818,
-"0c5c9c1f501cbbcd": 1793336458.9355783,
 "0c9384fe3ce9a6dd": 1796749235.406338,
 "0c9431f21100e6db": 1795183280.2074625,
 "0c982475f153e089": 1794240062.866047,
@@ -234,7 +233,6 @@
 "1051d0cb13e63b77": 1794672052.5191302,
 "10521b61620ba7e9": 1795021272.003537,
 "1076a3c60f5adf73": 1795125680.8884284,
-"107aa1b6166f4894": 1793336458.9355783,
 "1082be4b3827945e": 1797037260.8934827,
 "1097e9149517b432": 1795183280.2074625,
 "109d99024a85ed2c": 1795532465.8254974,
@@ -1201,6 +1199,7 @@
 "4ca05b8067e00e3a": 1795586469.8880508,
 "4cb02281dd562d3a": 1796079648.618695,
 "4cb1e6d586b69bd6": 1796410873.8207748,
+"4cb4e42607c507c7": 1797228065.5002167,
 "4cc886911f1b9442": 1795798886.1762474,
 "4ce53216c0e31185": 1795298461.9320576,
 "4cfd4cbe4b2a43e6": 1794988839.2194102,
@@ -4048,6 +4047,7 @@
 "Microsoft president warns lack of public trust could hold back AI innovation": 1797220839.2154171,
 "MiniMax Adds Self-Hosted DeepSeek-V4.1-Flash to M Plan Subscription for All Tiers": 1797217269.4917748,
 "Molmo 3 brings open-source 3D spatial understanding to compact vision models": 1797080434.1697059,
+"Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says": 1797228065.5002213,
 "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": 1797177651.3657718,
 "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price": 1797134459.6770666,
 "OpenAI Revenue Goals Lag After Cool Reaction to Older Model": 1797210049.4175909,
@@ -4079,5 +4079,5 @@
 "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)": 1797210049.4175909,
 "\ud83e\udde0 Kalshi asks the Supreme Court to wait": 1797170467.7541633
 },
-"updated": 1797224446
+"updated": 1797228065
 }
