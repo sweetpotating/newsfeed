@@ -916,6 +916,7 @@
 "3805614ceb4d7fd4": 1796842890.1115546,
 "380a952a0f9ffbfa": 1794330059.1950133,
 "384d6d2ba90d8386": 1796090486.7353635,
+"386723dec8238fe5": 1797332445.851827,
 "38987a3d9a505918": 1797296461.885927,
 "38c2ca2319d09811": 1794355256.4202173,
 "38d4106965115ed4": 1796734860.0937493,
@@ -1835,6 +1836,7 @@
 "75623b38e68bd27d": 1795028473.0808733,
 "75679f5aa60bfcf8": 1793808081.4514391,
 "7572440ce0c76217": 1794502843.5308235,
+"757dd2c5f35b2cf8": 1797332445.851827,
 "7586053bbaebdf07": 1796418051.3199246,
 "7590c66aaa74c780": 1796468457.9887447,
 "75927f7415be9e46": 1796774479.4296265,
@@ -2514,6 +2516,7 @@
 "a0beaac744c1327e": 1797019265.989909,
 "a0d04bf35bb2d87b": 1794934894.502341,
 "a0d7ec6e3cea5713": 1795518061.2017066,
+"a0dfe50567c74a10": 1797332445.851827,
 "a0ea6ad5828e7a17": 1795010505.0958245,
 "a10e784d27f82812": 1796238053.8166835,
 "a11b33e8f3f3b13f": 1797192057.9683104,
@@ -3690,6 +3693,7 @@
 "eaac166382a2867f": 1796284870.0654893,
 "eab2971cb51256bc": 1796086859.1196854,
 "eaba440dbf1b2c97": 1794978044.3809445,
+"eabc23b7f41b26cf": 1797332445.851827,
 "eac2e68ba50e05e0": 1796259682.4451644,
 "eac430651d9a4310": 1796191287.855851,
 "ead6fc0a2c6a0e53": 1794297690.9672627,
@@ -4037,6 +4041,7 @@
 "titles": {
 "AI Found Shortcut Through Classic Encryption\u2014And the Internet Isn\u2019t Ready": 1797249656.7152488,
 "AI Is Becoming City Hall\u2019s First Responder to Complaints": 1797238851.899475,
+"AI Pays Off More When Companies Let It Do the Work": 1797332445.8518326,
 "AI Shopping Hosts Are Coming for the Influencer Economy": 1797289247.223055,
 "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance": 1797328855.2939672,
 "AI taught robots to think. Now they need to learn to move.": 1797325276.8394291,
@@ -4092,6 +4097,7 @@
 "Google Unveils Redesigned Personal Agent for Gemini": 1797274850.6400256,
 "Google overhauls its Gemini AI agent to better compete with Muse and Dots": 1797282046.7463963,
 "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant": 1797274850.6400256,
+"Google\u2019s Latest AI Model Let Me Strip My Selfie\u2014and Yank the Briefs Down": 1797332445.8518326,
 "HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation": 1797217269.4917748,
 "How Chinese firms breathed life into dancing robots: will they ever outperform humans?": 1797217269.4917748,
 "How Instant Pay and AI Will Redefine Payroll in 2027": 1797300078.4749243,
@@ -4125,6 +4131,7 @@
 "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot": 1797321637.7273335,
 "Noida's Alphadroid Enters Warehouse Automation With 5 Indian-Made Robots": 1797231650.9286635,
 "Nvidia CEO Jensen Huang skips Trump\u2019s Mar-a-Lago G20 dinner amid China export scrutiny": 1797303645.6247656,
+"Nvidia halts shipments of four AI chip models to China amid US export scrutiny: sources": 1797332445.8518326,
 "Nvidia shares erase all gains since Jensen Huang returned as CEO": 1797314479.959146,
 "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says": 1797228065.5002213,
 "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": 1797177651.3657718,
@@ -4155,6 +4162,7 @@
 "Publishers say Meta planned book-scanning operation to train AI on millions of titles": 1797264085.287317,
 "Qingcheng.ai Releases DeepSeek Inference Solution on Huawei Ascend 950DT": 1797321637.7273335,
 "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17": 1797235280.98008,
+"Sarvam Has Startup Founders\u2019 Attention. Keeping Them is the Real Test": 1797332445.8518326,
 "Senate Bill Would Give Washington Power to Pause Frontier AI Models": 1797300078.4749243,
 "SenseTime Releases SenseNova 6.9 Flash for 3D Creation, Code-Generated Video and Agent Workflows": 1797303645.6247656,
 "Seres launches AIROB robotics brand, with consumer robot dog due December 17": 1797328855.2939672,
@@ -4183,5 +4191,5 @@
 "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)": 1797210049.4175909,
 "\ud83e\udde0 Kalshi asks the Supreme Court to wait": 1797170467.7541633
 },
-"updated": 1797328855
+"updated": 1797332445
 }
