@@ -1154,6 +1154,7 @@
 "48b23efc1e8f7c9e": 1794747648.997747,
 "48cd50e2ad52fc3d": 1796310031.944159,
 "48db849ea75931ba": 1794877250.7159326,
+"48ec360f674eaae3": 1797318051.3747072,
 "4907eb362d1d1eb1": 1794574870.4401853,
 "49100a7e46717c31": 1795716065.4825337,
 "4923cacac1a365e3": 1793782866.441506,
@@ -2799,7 +2800,6 @@
 "b3576cdc2f9e0ceb": 1796857237.7500637,
 "b35f4514a643688e": 1795438865.3195949,
 "b38ab0af22e5ba89": 1797274850.6400175,
-"b38bf667ae669091": 1793430042.0412006,
 "b39a2105e961e04c": 1794542466.7538683,
 "b39dc06f9ceb8330": 1796720471.0287817,
 "b3a9336b5422bcca": 1795140063.0383883,
@@ -3244,6 +3244,7 @@
 "cf1baa5cc766f3c9": 1796652061.3326907,
 "cf268a0d6307d5db": 1795892442.9234881,
 "cf29ce376c8be3ff": 1793829656.0402293,
+"cf2da91f8e923429": 1797318051.3747072,
 "cf3c1be3e122c303": 1793671272.6019194,
 "cf4c73d79350a6db": 1796310044.6361952,
 "cf7162e2480c3f13": 1794261661.2247093,
@@ -4058,6 +4059,7 @@
 "Computer Prices Jump 10.5% Amid Rising AI Demand": 1797210049.4175909,
 "DEPTRUM Launches Nova Egocentric Data Capture System for Embodied AI Training": 1797235280.98008,
 "DeepSeek Harness adds messaging app support for assigning AI tasks": 1797235280.98008,
+"DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?": 1797318051.3747118,
 "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips": 1797264085.287317,
 "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls": 1797285666.496469,
 "Doctors are getting paid $500 an hour to create AI clones of themselves": 1797260446.684038,
@@ -4104,6 +4106,7 @@
 "Microsoft president warns lack of public trust could hold back AI innovation": 1797220839.2154171,
 "MiniMax Adds Self-Hosted DeepSeek-V4.1-Flash to M Plan Subscription for All Tiers": 1797217269.4917748,
 "NRF increases focus on agentic commerce public policy": 1797285666.496469,
+"NVIDIA Invests \u20b9218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India": 1797318051.3747118,
 "Noida's Alphadroid Enters Warehouse Automation With 5 Indian-Made Robots": 1797231650.9286635,
 "Nvidia CEO Jensen Huang skips Trump\u2019s Mar-a-Lago G20 dinner amid China export scrutiny": 1797303645.6247656,
 "Nvidia shares erase all gains since Jensen Huang returned as CEO": 1797314479.959146,
@@ -4162,5 +4165,5 @@
 "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)": 1797210049.4175909,
 "\ud83e\udde0 Kalshi asks the Supreme Court to wait": 1797170467.7541633
 },
-"updated": 1797314479
+"updated": 1797318051
 }
