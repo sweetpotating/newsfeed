@@ -358,7 +358,6 @@
 "17792222f0c0afd8": 1796850082.7421644,
 "179eeb919b5a0a76": 1796079648.618695,
 "179f3baca03445f7": 1796335286.5354323,
-"17b6e95d34370bd0": 1793768466.9026482,
 "17d9f8b957d86eb9": 1793862051.3263736,
 "17e3528db3783f13": 1793793648.4330723,
 "17f42f51dd1fd110": 1796310044.6361952,
@@ -2480,6 +2479,7 @@
 "985cdc050586fc2b": 1796418051.3199246,
 "9860839759eff773": 1796677253.6188967,
 "9869dfe02d931d57": 1795006855.907413,
+"987823be0a0bf846": 1797660044.5484076,
 "988ce07c325e4c6a": 1795125680.8884284,
 "98a3ffd53062c420": 1794729662.5236177,
 "98a835cccc2fa784": 1797645675.4216387,
@@ -3650,6 +3650,7 @@
 "e03dbfb168c0f274": 1793815293.7176309,
 "e03fe4ba386bc9aa": 1793955636.4371676,
 "e05b611a819cfbb9": 1795471227.9536004,
+"e069a49e574ce7d9": 1797660044.5484076,
 "e06ef7a811b1eb83": 1794124879.2776277,
 "e08332810b97bb63": 1793901639.4225066,
 "e08c20c2b193b1ab": 1795474849.0219686,
@@ -4205,6 +4206,7 @@
 "Analysis: Inside Anthropic\u2019s 500\u00d7 Surge in Machine Labor": 1797609669.748858,
 "Ant International Details 7B Payment Model Antom 3-in-1 Transformer That Cut Losses by 37.88%": 1797559267.4339318,
 "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App": 1797573659.282461,
+"Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code": 1797660044.5484104,
 "Anthropic Wants to Solve Biology. It Needs Scientists\u2019 Help": 1797530461.0695806,
 "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch": 1797534087.523588,
 "Anthropic publishes hundreds of AI-generated biology hypotheses": 1797534087.523588,
@@ -4220,6 +4222,7 @@
 "BIAN welcome 18 new members": 1797498071.3941565,
 "Beyond the bottleneck: Rapid AI prototyping with Model Specializer": 1797613271.023959,
 "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages": 1797642047.7044196,
+"Can This Indian AI Startup Help End 6 Infectious Diseases?": 1797660044.5484104,
 "Character.AI's $25 Million Bankruptcy Sale Gets Court Nod Despite Data Concerns": 1797487256.7020202,
 "ChatGPT\u2019s Skydive voice control is now on Windows": 1797638469.2317421,
 "China AI investments surge amid US technology race": 1797501664.1274235,
@@ -4388,5 +4391,5 @@
 "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse": 1797638469.2317421,
 "\ud83e\udde0 State of Fintech 2027 - Finance\u2019s New Era": 1797516044.2352445
 },
-"updated": 1797656465
+"updated": 1797660044
 }
