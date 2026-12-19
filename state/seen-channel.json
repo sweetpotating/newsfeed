@@ -2945,6 +2945,7 @@
 "b6b73916eac66f7c": 1795186864.3488665,
 "b6d315d7b65c4bad": 1796180482.926721,
 "b6e9206ca3d25845": 1797508842.6116185,
+"b73383081be5f81b": 1797692436.2306538,
 "b74c882bfeaecf3c": 1796216470.5667613,
 "b74f0979a0041a24": 1797084070.2285433,
 "b7560196b1d1c140": 1794758465.4570594,
@@ -4187,6 +4188,7 @@
 "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code": 1797660044.5484104,
 "Anthropic Wants to Solve Biology. It Needs Scientists\u2019 Help": 1797530461.0695806,
 "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch": 1797534087.523588,
+"Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level": 1797692436.2306561,
 "Anthropic publishes hundreds of AI-generated biology hypotheses": 1797534087.523588,
 "Anthropic soars 12% to close above $2 trillion market cap for the first time": 1797631269.9686368,
 "Anthropic to block Claude users from AI pretraining research while exempting its own labs": 1797685251.6792328,
@@ -4347,5 +4349,5 @@
 "ZTE shifts smartphone business to independently operated subsidiary in AI push": 1797602458.181831,
 "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse": 1797638469.2317421
 },
-"updated": 1797688866
+"updated": 1797692436
 }
