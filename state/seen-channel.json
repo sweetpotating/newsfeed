@@ -1474,6 +1474,7 @@
 "5dab3f0243ea1b86": 1794834047.0977623,
 "5db26313fd8fb7e8": 1796284852.880404,
 "5dc12a2327e6f454": 1794859249.4449594,
+"5dcecb5994e65efa": 1797807647.3096223,
 "5dd162ab8cb823d9": 1795089696.8266363,
 "5dd1ea86ad525f20": 1794963656.2011764,
 "5dd43369d1d50990": 1795096879.065799,
@@ -4021,13 +4022,11 @@
 "ffff64bdaa6416b1": 1797429675.8311105
 },
 "titles": {
-"A Kill Switch for AI Chips Is a Security Nightmare": 1797631269.9686368,
 "Agentic AI and the future of B2B payments": 1797724843.8640625,
 "Anthropic Adds Dictation and Live Translation Features to Claude": 1797688866.18111,
 "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code": 1797660044.5484104,
 "Anthropic Wants to Stop Claude From Building Better AI Models": 1797696073.1978269,
 "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level": 1797692436.2306561,
-"Anthropic soars 12% to close above $2 trillion market cap for the first time": 1797631269.9686368,
 "Anthropic to block Claude from being used to pretrain new AI models": 1797793232.7525625,
 "Anthropic to block Claude users from AI pretraining research while exempting its own labs": 1797685251.6792328,
 "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds": 1797735661.5575752,
@@ -4065,7 +4064,6 @@
 "Meta turns your Muse AI chats into personalized Instagram and Facebook ads": 1797775270.9983149,
 "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory": 1797678066.4544785,
 "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense": 1797786040.1443481,
-"Microsoft Copilot Paid Seat Growth Hits Record Low": 1797631269.9686368,
 "MiniMax Details Finance Last Exam Benchmark Testing AI Agents on Senior Review": 1797649276.5285203,
 "Mom sues Google, says Gemini urged teen daughter to run away": 1797634852.0803287,
 "Moxin Technology's MoWorld 4D World Model Tops TriWorldBench at 73.89": 1797649276.5285203,
@@ -4078,7 +4076,6 @@
 "OpenAI shows the AI self-optimization potential Anthropic warned about": 1797775270.9983149,
 "OpenAI's AI agents took on more research decisions while humans lost track": 1797706842.639737,
 "Our favorite Installer things of 2026": 1797685251.6792328,
-"Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests": 1797631269.9686368,
 "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%": 1797663678.8768053,
 "Securing Agentic Commerce: Identity & Tokenization": 1797638469.2317421,
 "Senate approves chip export control bills amid Nvidia scandal, sends to House": 1797793232.7525625,
@@ -4088,12 +4085,12 @@
 "Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model": 1797663678.8768053,
 "The Open-Source AI Tools That Changed How Developers Built in 2026": 1797638469.2317421,
 "The Top 10 Biggest Tech Acquisitions of 2026 Explained": 1797742860.9306266,
-"The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level": 1797631269.9686368,
 "The year AI got better, and the backlash got worse": 1797696073.1978269,
 "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should": 1797681695.1497178,
 "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails": 1797793232.7525625,
 "US Senate passes chip export restrictions in wake of Nvidia scandal": 1797793232.7525625,
 "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases": 1797688866.18111,
+"Understanding the bifurcation of payments": 1797807647.309625,
 "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation": 1797649276.5285203,
 "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents": 1797634852.0803287,
 "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models": 1797663678.8768053,
@@ -4102,5 +4099,5 @@
 "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019": 1797804064.6720314,
 "\ud83e\udde0 The Top 10 Brainfoods of 2026": 1797775270.9983149
 },
-"updated": 1797804064
+"updated": 1797807647
 }
