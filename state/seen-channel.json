@@ -3458,6 +3458,7 @@
 "d89c0cd582d77935": 1797634852.0803232,
 "d8d6777ecf090783": 1795644060.5137515,
 "d8f37751f6bbafe7": 1796223693.0729768,
+"d909fed9bfdbda11": 1797735661.5575726,
 "d92c984a09cf4648": 1794636065.5029166,
 "d93028d37ad75eef": 1796065248.4883158,
 "d930ebd0b69d2f07": 1794988839.2194102,
@@ -4109,7 +4110,6 @@
 "Alibaba\u2019s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target": 1797573659.282461,
 "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit": 1797620499.2684453,
 "Analysis: Inside Anthropic\u2019s 500\u00d7 Surge in Machine Labor": 1797609669.748858,
-"Ant International Details 7B Payment Model Antom 3-in-1 Transformer That Cut Losses by 37.88%": 1797559267.4339318,
 "Anthropic Adds Dictation and Live Translation Features to Claude": 1797688866.18111,
 "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App": 1797573659.282461,
 "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code": 1797660044.5484104,
@@ -4123,6 +4123,7 @@
 "AnySearch Upgrades Agent Code Search Across 250 Million Source Files With Two-Hop Reading": 1797577311.40635,
 "AppZen expands Mastercard deal for AI card spend auditing": 1797609669.748858,
 "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters": 1797570064.429174,
+"As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds": 1797735661.5575752,
 "Beyond the bottleneck: Rapid AI prototyping with Model Specializer": 1797613271.023959,
 "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages": 1797642047.7044196,
 "Can This Indian AI Startup Help End 6 Infectious Diseases?": 1797660044.5484104,
@@ -4133,7 +4134,6 @@
 "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027": 1797624067.5585485,
 "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing": 1797620499.2684453,
 "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises": 1797570064.429174,
-"DeepSeek Launches Voice Assistant With Four Voice Options and iOS Dynamic Island Support": 1797559267.4339318,
 "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper": 1797649276.5285203,
 "DeepSeek rolls out voice chat with four voices and web search": 1797602458.181831,
 "Does Your Industry Have Its Own Central Bank?": 1797616886.10967,
@@ -4145,7 +4145,6 @@
 "EngineAI Releases Awaken-HI Simulation Post-Training Weights and 970,000-Frame Teleoperation Dataset": 1797732051.1613457,
 "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque": 1797656465.5648906,
 "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019": 1797714077.1773555,
-"FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview": 1797559267.4339318,
 "FTC and DOJ say that reverse acquihires need to go through antitrust review": 1797634852.0803287,
 "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats": 1797638469.2317421,
 "Fiserv takes on quantum cyber threat with new security practice": 1797627691.6688397,
@@ -4168,7 +4167,6 @@
 "How managers can coach their teams as AI changes the job": 1797580875.1617715,
 "How we built Intelligent UI in ChatGPT": 1797616886.10967,
 "Hygon bets on new GPU, software compatibility to power China\u2019s 10-trillion-parameter AI push": 1797562871.2781858,
-"Infinigence AI Launches EvoInf Open-Source Community With Four Chinese Chip Platforms": 1797559267.4339318,
 "Introducing GPT-Live-1.2 with full-duplex video": 1797613271.023959,
 "Introducing Gemini Helium": 1797613271.023959,
 "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour": 1797706842.639737,
@@ -4225,7 +4223,6 @@
 "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level": 1797631269.9686368,
 "The year AI got better, and the backlash got worse": 1797696073.1978269,
 "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should": 1797681695.1497178,
-"Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it": 1797559267.4339318,
 "Trump\u2019s willingness to sell China more chips raises questions over paused Nvidia shipments": 1797562871.2781858,
 "UK Parliament isn't letting Anthropic off the hook over that redacted METR report": 1797609669.748858,
 "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases": 1797688866.18111,
@@ -4242,5 +4239,5 @@
 "ZTE shifts smartphone business to independently operated subsidiary in AI push": 1797602458.181831,
 "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse": 1797638469.2317421
 },
-"updated": 1797732051
+"updated": 1797735661
 }
