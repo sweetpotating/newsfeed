@@ -1,45 +1,45 @@
 {
-"generated": 1797724873,
+"generated": 1797760870,
 "posts": [
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\">Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</a></b>\n<i>TechCrunch AI · 🟧 Claude · 3h ago</i>\n\nAnthropic said, &quot;We expect this approach to be unpopular.&quot;\n\n<a href=\"https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\">Read more →</a>",
+"text": "🤖 AI Platform\n<b><a href=\"https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds\">As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds</a></b>\n<i>SCMP – Tech · 🟢 ChatGPT · 🌏 Asia · 7h ago</i>\n\nIn the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts ea…\n\n<a href=\"https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds\">Read more →</a>",
+"photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4067d490-062d-4d3b-988d-09752689a032_79aa2476.jpg?itok=DwUOVSgJ&v=1797605240"
+},
+{
+"text": "💳 Agentic Commerce\n<b><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWQydHZWdl9fbVJiNE91S08tWDdndkpJWVYyS0w1NXNnMFZfWkIxdi1XQ2J6TmVTLXdhaDlCTGMyM0pQb3BQM0c0T1ZXZXphbk9SQzYtMEU4MVhIY2tUSFZtRU1hZHFxaW93MlRGZlVCUVNaOUlaNDBVbkROLXdXR1Z1Xzd5YURLZkNiTE9Wa2dqdVpCN1VZa0l2WE9Nbms?oc=5\">Deep Dive: Visa CLI uses your card to vouch for an agent: By Sam Boboev</a></b>\n<i>Finextra Research · 37m ago</i>\n\n<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWQydHZWdl9fbVJiNE91S08tWDdndkpJWVYyS0w1NXNnMFZfWkIxdi1XQ2J6TmVTLXdhaDlCTGMyM0pQb3BQM0c0T1ZXZXphbk9SQzYtMEU4MVhIY2tUSFZtRU1hZHFxaW93MlRGZlVCUVNaOUlaNDBVbkROLXdXR1Z1Xzd5YURLZkNiTE9Wa2dqdVpCN1VZa0l2WE9Nbms?oc=5\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/\">OpenAI&#x27;s AI agents took on more research decisions while humans lost track</a></b>\n<i>The Decoder · 🟢 ChatGPT · 5h ago</i>\n\nOpenAI&#x27;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted abo…\n\n<a href=\"https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/\">Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race</a></b>\n<i>The Decoder · 🟧 Claude · 🟢 ChatGPT · 11h ago</i>\n\nFormer researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured…\n\n<a href=\"https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models\">Anthropic Wants to Stop Claude From Building Better AI Models</a></b>\n<i>Analytics India Magazine · 🟧 Claude · 🌏 Asia · 8h ago</i>\n\nThe restrictions don&#x27;t apply to the company&#x27;s internal research models. Anthropic acknowledged that its safeguards could block legitimate research, particularly\n\n<a href=\"https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models\">Read more →</a>",
-"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769242907266-eef63a26-9638-43d9-9f63-49bc466a9d27-s0tpqj.webp"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/\">Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level</a></b>\n<i>The Decoder · 🟧 Claude · 9h ago</i>\n\nAnthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly no…\n\n<a href=\"https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/\">Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows</a></b>\n<i>The Decoder · 🟧 Claude · 11h ago</i>\n\nGroups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day.…\n\n<a href=\"https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/\">Anthropic to block Claude users from AI pretraining research while exempting its own labs</a></b>\n<i>The Decoder · 🟧 Claude · 11h ago</i>\n\nStarting with the next Opus model, Anthropic will block requests related to pretraining large language models. It&#x27;s already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opu…\n\n<a href=\"https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png"
-},
-{
-"text": "💳 Agentic Commerce\n<b><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHprU2F2cW9pdFNnMkVBLV9WbEgzNWJndUtSbUFSd0RLVEJVbzhQejNxajBjallWYzZPRHduM0JGc0lGU1M3elAzY29pQ0tBdVdkRmFzc3ptbGI3TE5RSS1UbmNRNnBQNU00YVRRbDlKN0JaU0xFdDM0UHMwWGJwM0g1dExLMWNPQkRrOU80TkJJOGNNZVdhMXY5SWcxbVc1Ty1yOFBoN3pGRVNESVE?oc=5\">Agentic AI and the future of B2B payments</a></b>\n<i>Mastercard · 2h ago</i>\n\n<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHprU2F2cW9pdFNnMkVBLV9WbEgzNWJndUtSbUFSd0RLVEJVbzhQejNxajBjallWYzZPRHduM0JGc0lGU1M3elAzY29pQ0tBdVdkRmFzc3ptbGI3TE5RSS1UbmNRNnBQNU00YVRRbDlKN0JaU0xFdDM0UHMwWGJwM0g1dExLMWNPQkRrOU80TkJJOGNNZVdhMXY5SWcxbVc1Ty1yOFBoN3pGRVNESVE?oc=5\">Read more →</a>",
+"text": "🌐 AI Industry\n<b><a href=\"https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/\">Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</a></b>\n<i>MarkTechPost · 3h ago</i>\n\nGoogle Research&#x27;s Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic…\n\n<a href=\"https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/\">Google Deepmind safety researcher steps down, warns we could lose control of AI</a></b>\n<i>The Decoder · 🔵 Gemini · 12h ago</i>\n\nNeel Nanda, head of Google Deepmind&#x27;s interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He&#x27;s…\n\n<a href=\"https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models.png"
+"text": "🌐 AI Industry\n<b><a href=\"https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained\">The Top 10 Biggest Tech Acquisitions of 2026 Explained</a></b>\n<i>Analytics India Magazine · 🌏 Asia · 5h ago</i>\n\nFrom AI coding and model development to cybersecurity and data centres, 2026 saw companies spending billions to secure their next competitive advantage.\n\n<a href=\"https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained\">Read more →</a>",
+"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797742206041-t0v4l.jpg"
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper\">DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper</a></b>\n<i>Pandaily (China) · 🐳 DeepSeek · 🌏 Asia · 21h ago</i>\n\nDeepSeek open-sourced 3FS vnext with erasure coding and a chunk-API KVCache client, detailing 1 EiB total storage and 100T+ daily tokens in a 15-page paper.\n\n<a href=\"https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper\">Read more →</a>",
-"photo": "https://cms-image.pandaily.com/1/1_deepseek_3fs_c940ffd503.png"
+"text": "🌐 AI Industry\n<b><a href=\"https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled\">India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale</a></b>\n<i>Analytics India Magazine · 🌏 Asia · 5h ago</i>\n\nSarvam, BharatGen, Soket, Gnani, CoRover, Tech Mahindra, Fractal and Krutrim rated on what they launched in 2026 and who actually uses their models.\n\n<a href=\"https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled\">Read more →</a>",
+"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768566847667-1865ad10-a487-4e43-a7ab-37c33929cb6b-g24o0t.webp"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset\">EngineAI Releases Awaken-HI Simulation Post-Training Weights and 970,000-Frame Teleoperation Dataset</a></b>\n<i>Pandaily (China) · 🌏 Asia · 8h ago</i>\n\nEngineAI released simulation post-training weights for its Awaken-HI humanoid model and the Awaken-Human-Sim dataset of 1,795 teleoperated episodes across 18 tasks.\n\n<a href=\"https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset\">Read more →</a>",
+"photo": "https://cms-image.pandaily.com/1/hero2_engineai_awaken_sim_e61e9dc0c1.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a></b>\n<i>TechCrunch AI · 13h ago</i>\n\nAn air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\n\n<a href=\"https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\">Read more →</a>",
+"photo": null
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/\">Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</a></b>\n<i>MarkTechPost · 15h ago</i>\n\nInworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.1…\n\n<a href=\"https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/\">Read more →</a>",
+"photo": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRjZOcTlfTVZpYTRxdTI2d1MyZUU0S0Q2V0tBYmpSekpSWnFoYUpCUGlMdDZOd2FDeFVSaG1DZFpNYnYzLWdPN1c4T0w0bmNMbnJnT0w1TEpEZk41WGRBY1lHVEdyOFpYU0xjX0QybU5yV29KTEp6U1JtMkZ4NXNmYVp6VzV0RmcyWUJKZnpZUDM2eWZtVlE?oc=5\">Shift.forward(): Seattle Agentic AI Meetup in Redmond</a></b>\n<i>GeekWire · 15h ago</i>\n\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRjZOcTlfTVZpYTRxdTI2d1MyZUU0S0Q2V0tBYmpSekpSWnFoYUpCUGlMdDZOd2FDeFVSaG1DZFpNYnYzLWdPN1c4T0w0bmNMbnJnT0w1TEpEZk41WGRBY1lHVEdyOFpYU0xjX0QybU5yV29KTEp6U1JtMkZ4NXNmYVp6VzV0RmcyWUJKZnpZUDM2eWZtVlE?oc=5\">Read more →</a>",
+"photo": null
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\">The year AI got better, and the backlash got worse</a></b>\n<i>The Verge – AI · 19h ago</i>\n\nToday, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…\n\n<a href=\"https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\">Read more →</a>",
+"photo": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
 }
 ]
 }
