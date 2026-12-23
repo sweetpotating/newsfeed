@@ -659,6 +659,7 @@
 "28e44d0826211b8c": 1797631269.9686313,
 "28e906b94ee4b3c8": 1794787245.852927,
 "28ee3a1afc39e38d": 1796414450.0814247,
+"290c2135e55b460c": 1798030884.5825772,
 "291160505e8d71b9": 1796241652.7044227,
 "291435da58aec0e1": 1796911248.5378644,
 "291d55329e85dcda": 1794826854.313226,
@@ -1509,7 +1510,6 @@
 "5d7fab33531b14f8": 1796313675.5676467,
 "5d96f527a39e5c8b": 1797015640.5865917,
 "5da3f919b74221d4": 1797292851.3483384,
-"5da43dd2846ea7ba": 1794142869.4087257,
 "5dab3f0243ea1b86": 1794834047.0977623,
 "5db26313fd8fb7e8": 1796284852.880404,
 "5dc12a2327e6f454": 1794859249.4449594,
@@ -1535,7 +1535,6 @@
 "5f03eb31460a3e2b": 1796140860.966891,
 "5f2ba49fa5a91713": 1797386471.6032512,
 "5f46b95b4391b10d": 1795676438.9994347,
-"5f49ba9c89e5136b": 1794142873.7425437,
 "5f5b901a61f49715": 1794664863.5331192,
 "5f90ae3c6234985d": 1794261650.8180437,
 "5f96a0ebfa7b0c58": 1794495665.0906487,
@@ -2262,6 +2261,7 @@
 "8c27e020959169e5": 1796245292.8373313,
 "8c2ce52d64a5da6c": 1797750075.5902693,
 "8c565aff9d75c813": 1797390077.7608123,
+"8c659ce1afe8c34b": 1798030884.5825772,
 "8c819e93418d4fd2": 1797591664.3166516,
 "8c8a83199f47a46b": 1797987643.5645268,
 "8c8c5a74314e490b": 1796767275.8841558,
@@ -3590,6 +3590,7 @@
 "df9db0a186482ef1": 1797436857.9653244,
 "dfa1c2f6033522c0": 1794272454.9585388,
 "dfb307003ac00a8b": 1795478471.3417337,
+"dfc2194ef15db20e": 1798030884.5825772,
 "dfc786d8b9d28a78": 1796911248.5378644,
 "dfd484090577858e": 1795021272.003537,
 "dfd97e0f4e634802": 1794484844.674435,
@@ -4130,6 +4131,7 @@
 },
 "titles": {
 "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help": 1797969685.8823612,
+"5 trends defining China\u2019s AI industry in 2026, and what to expect next year": 1798030884.5825818,
 "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point": 1798023691.4685812,
 "AI Agent Creator Pickle Raises $73 Million to Grow Korea Success": 1797919253.6461582,
 "AI Agents Test the Boundaries of Corporate Liability": 1797872449.402126,
@@ -4141,6 +4143,7 @@
 "AI appointment scheduling and the patient journey": 1797991246.9943244,
 "AI chatbot companies are blocking independent tests for mental health risks, study finds": 1797876076.9457629,
 "AI chip export control bills up for House vote in Nvidia scandal's wake": 1797883287.6225023,
+"AI enters its voice era as OpenAI, Anthropic and Meta vie to win users": 1798030884.5825818,
 "AI in science: 5 existential questions, answered": 1797937299.9241796,
 "AI is Changing the Rules of Tech Careers. Are Your Skills Keeping Up?": 1798016475.8065712,
 "AI, E-Commerce, and the Shift Toward More Selective Holiday Spending": 1797980452.29801,
@@ -4280,6 +4283,7 @@
 "SAP Eyes Pigment Acquisition to Further Agentic AI Goals": 1797940861.0367503,
 "SAP looks to play catchup in AI with Pigment purchase": 1797926459.3052285,
 "Scaler Leases Wipro\u2019s 20-Acre Bengaluru Campus for \u20b91,700 Cr: Report": 1798023691.4685812,
+"Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses": 1798030884.5825818,
 "Shopify Gives Merchants AI Agents to Build Custom Software": 1797973259.7129624,
 "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks": 1797901274.5277436,
 "Tech\u2019s Fast-Growing Startups Confront the Cost of AI-Powered Growth": 1797994880.9702792,
@@ -4320,5 +4324,5 @@
 "\u2018Artificial\u2019 Roasts AI\u2019s Creators\u2014and Sends a Dark Warning About Its Dangers": 1797858086.6474113,
 "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?": 1797858086.6474113
 },
-"updated": 1798027265
+"updated": 1798030884
 }
