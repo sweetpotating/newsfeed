@@ -843,6 +843,7 @@
 "330644182185de1e": 1797516044.2352397,
 "3330f1546ea99d7f": 1794952876.9494395,
 "3345066b6013c68d": 1795471227.9536004,
+"334d7d20b54fd621": 1798048849.418947,
 "3359e995e638b7ff": 1797879647.7236364,
 "335dda0d42ea493e": 1797354043.2239125,
 "3362736ee344fcb4": 1796673684.9829664,
@@ -1171,6 +1172,7 @@
 "4784204a2342b631": 1795035648.5974877,
 "47bc091cf03bf0b5": 1794189655.0474193,
 "47c3af432ba77ddc": 1798005642.1260607,
+"47c8b3394061b9a3": 1798048849.418947,
 "47d125d3ca8aee79": 1795528863.1408024,
 "47dd437e3d53eeb2": 1797328855.2939596,
 "4813eabb4aca26e6": 1797688866.1811073,
@@ -3814,6 +3816,7 @@
 "eb03aecf00a67b3a": 1797858086.6474059,
 "eb32952de916b4d3": 1797994880.970274,
 "eb5651893373d43e": 1797422440.9261625,
+"eb57984e46fa8296": 1798048849.418947,
 "eb659a598f81d562": 1796994059.2609286,
 "eb718619b403ce9e": 1796691646.7974627,
 "eb8cf1f971d13e98": 1796320862.9569838,
@@ -4169,6 +4172,7 @@
 "Amazon opens its product catalog to AI assistant Instinct": 1797984039.668064,
 "Amazon\u2019s AI Agent Reversal Could Set the Course for Agentic Commerce": 1797962494.2089102,
 "An update on OpenAI\u2019s approach to safety cases": 1797973259.7129624,
+"Animating worlds": 1798048849.4189525,
 "Another AI employee leaves Google over frontier pacing concerns": 1797879647.723644,
 "Anthropic Projects Self-Improving AI Will Arrive Next Summer": 1797951648.3132534,
 "Anthropic Puts a 14-Day Speed Bump on AI Self-Improvement": 1797930042.891679,
@@ -4210,6 +4214,7 @@
 "Earendil releases Pi Roam, an open source agentic operating system": 1797901274.5277436,
 "Experimental Parkinson\u2019s therapy built with Alibaba AI model cleared for US clinical trials": 1798027265.6702592,
 "Fraud and Insurance Costs Raise the Price of Innovation for CFOs": 1797980452.29801,
+"Friend Turns AI Companion Into $999-per Month Assistant": 1798048849.4189525,
 "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month": 1797976860.2121854,
 "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano": 1797876076.9457629,
 "GPT-Ada helps physicists make progress on decades-old problems": 1797897682.7262826,
@@ -4300,6 +4305,7 @@
 "Trump leaves open whether he\u2019ll sign AI chip export control bill": 1797980452.29801,
 "Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019": 1798023691.4685812,
 "Tuio adopts Personal Agent Protocol for AI-assisted insurance sales": 1797962494.2089102,
+"US AI regulations, from principles to (a lack of) actions": 1798048849.4189525,
 "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters": 1797879647.723644,
 "Voice AI Interactions Projected to Jump 70% by 2030": 1798041687.2640066,
 "Volcano Engine Launches veKnow Knowledge Engine to Compile Enterprise Data for AI Agents": 1797908466.3682067,
@@ -4320,5 +4326,5 @@
 "Your next customer might be an AI agent, and it won\u2019t tell you": 1797984039.668064,
 "\ud83e\udde0 Can Banks Run on Paper? Cyberattacks and Post-Quantum": 1798034444.956268
 },
-"updated": 1798045252
+"updated": 1798048849
 }
