@@ -33,7 +33,6 @@
 "01b9a95b42f09884": 1797814895.6346793,
 "01baad1fba76a3ae": 1798124476.4655538,
 "01caef283f71e0a0": 1796176837.2490103,
-"01e7bae77e42e0a6": 1794268868.6716173,
 "01e948f56401a282": 1797210049.4175835,
 "01e9e65c5758eb7f": 1795539680.5696135,
 "01fcd5e20017b384": 1797411660.3369336,
@@ -391,7 +390,6 @@
 "1a7caf61dab36232": 1794560475.3331509,
 "1a7fc576b82b0a71": 1797303645.6247602,
 "1a809d37e75bce74": 1796662864.2383611,
-"1a8f4cfc5e81a49a": 1794268868.6716173,
 "1a98dd909f34a647": 1798045252.6762898,
 "1aa263d1f97f9569": 1796688062.6681476,
 "1aa2964ebd1b6e4a": 1797390077.7608123,
@@ -783,7 +781,6 @@
 "30f846341c70edee": 1797494488.8969133,
 "310ebb55ae4d7dca": 1795456833.9642322,
 "31125733d31da640": 1795539680.5696135,
-"31231798442610ad": 1794268868.6716173,
 "312919fb5c790c44": 1798156859.4151795,
 "312f3b2cbc15ea69": 1796918474.268143,
 "3137c19393e03d23": 1796338884.125599,
@@ -3018,6 +3015,7 @@
 "bc43c86f307822df": 1796414450.0814247,
 "bc54bb9591e6ec97": 1794506483.6985078,
 "bc82cb4f1070e241": 1794639659.3655012,
+"bc83d4a7de4a15bf": 1798160439.41304,
 "bc89b15653cb6baa": 1794834047.0977623,
 "bca213d3597f7864": 1796108438.3973246,
 "bca9dee61153d564": 1798117259.1193204,
@@ -4142,6 +4140,7 @@
 "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get": 1798059679.117604,
 "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control\u2014or maybe not": 1798027265.6702592,
 "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn": 1798045252.6762955,
+"At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG": 1798160439.4130418,
 "Audiences Don\u2019t Want AI. Hollywood Should Listen to Them": 1797994880.9702792,
 "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT": 1798081282.613981,
 "BankThink There is a huge charge-back problem looming over agentic payments": 1798117259.1193242,
@@ -4243,5 +4242,5 @@
 "Why tech made us feel insane this year": 1798131679.8595936,
 "\ud83e\udde0 Can Banks Run on Paper? Cyberattacks and Post-Quantum": 1798034444.956268
 },
-"updated": 1798156859
+"updated": 1798160439
 }
