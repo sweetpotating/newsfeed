@@ -2884,6 +2884,7 @@
 "b433d9f37f1a5a9b": 1795770063.7225323,
 "b43daa5a5b429231": 1796187643.641511,
 "b47b8cbd030baf55": 1794560488.139749,
+"b47be3df3c2dedee": 1798185646.6482139,
 "b4b1ca256df4aef1": 1795550463.1689131,
 "b4ee3d15a716e1fe": 1797037260.8934827,
 "b4f5644bd7d063c0": 1796907681.667948,
@@ -4136,6 +4137,7 @@
 "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG": 1798160439.4130418,
 "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT": 1798081282.613981,
 "BAAI Releases and Open-Sources BrainToken, a Unified Encoder for Cross-Species Neural Data": 1798182078.016126,
+"Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies": 1798185646.6482167,
 "BankThink There is a huge charge-back problem looming over agentic payments": 1798117259.1193242,
 "Banks Race to Turn Scam Reports Into Fraud Prevention": 1798020141.1406405,
 "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot": 1798012849.268626,
@@ -4190,8 +4192,6 @@
 "ModelBest Unveils MiniCPM-o 5.5, a Native Full-Duplex Omnimodal Agent With Mid-Conversation Tool Use": 1798102880.8708746,
 "More than half of China\u2019s population now uses generative AI": 1798099271.1623762,
 "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again": 1798034444.956268,
-"NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns": 1798009289.3415892,
-"Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker": 1798009289.3415892,
 "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus": 1798095664.389793,
 "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access": 1798142457.8485446,
 "OpenAI is pushing for a federal agency to oversee the world's most powerful AI": 1798106491.2482994,
@@ -4234,5 +4234,5 @@
 "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship": 1798182078.016126,
 "\ud83e\udde0 Can Banks Run on Paper? Cyberattacks and Post-Quantum": 1798034444.956268
 },
-"updated": 1798182078
+"updated": 1798185646
 }
