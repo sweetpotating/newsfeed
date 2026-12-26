@@ -134,6 +134,7 @@
 "09a5a4f634188cd5": 1797822058.3621001,
 "09abf518e7e0b6df": 1797879647.7236364,
 "09baccf4e2783c02": 1797901274.5277374,
+"09cf547dfd55a7d7": 1798286456.2142863,
 "09e1ede38e55cb4a": 1796641289.0500016,
 "0a1da04bd3e0af62": 1795518050.7704275,
 "0a2a5bd8a39431b3": 1795593652.4731176,
@@ -2043,6 +2044,7 @@
 "840909c598c0a083": 1796180469.528961,
 "8435e2136be350ed": 1797177651.365768,
 "843ff0298dd9e4e6": 1796050858.421578,
+"8454255973ad2847": 1798286456.2142863,
 "845b2050df4d0000": 1794420072.7671146,
 "845d262c5f859f73": 1795586460.656763,
 "84647ff693b8b6a0": 1796158844.6358914,
@@ -3984,9 +3986,8 @@
 "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture": 1798272076.5710237,
 "AI Tools Power Surge in Fake eCommerce Sites": 1798149633.7082095,
 "AI agents still struggle to turn meeting videos into finished file edits, study shows": 1798196455.936823,
-"AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027": 1798110082.6498554,
+"AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half": 1798286456.2142909,
 "AI is accelerating cyberattacks. The playbook looks familiar": 1798203663.6700592,
-"AI is giving people an extreme case of future shock": 1798110082.6498554,
 "AI recorder maker Plaud denies China exit amid reports of sweeping layoffs": 1798218049.0444407,
 "Agentic checkout needs delivery, not just payment": 1798128052.8728378,
 "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026": 1798156859.4151828,
@@ -4007,7 +4008,6 @@
 "China\u2019s quest to close AI and tech gaps with US \u2013 and how far it has come in 2026": 1798171237.5234401,
 "Claude Opus 5.6 takes rule-following too far and silently deletes research data": 1798279243.416161,
 "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year": 1798131679.8595936,
-"Coforge Rolls Out AI Context Layer Built Specifically for Banks": 1798110082.6498554,
 "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds": 1798268449.4854164,
 "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026": 1798164061.3919034,
 "DeepSeek opens image search API to developers at the same price as text search": 1798218049.0444407,
@@ -4015,6 +4015,7 @@
 "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds": 1798189338.0646133,
 "Fintech Without Borders | TWIF Greater China": 1798131679.8595936,
 "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use": 1798232433.11548,
+"From Decision Models to World Models: Top 20 AI Technologies of 2026": 1798286456.2142909,
 "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026": 1798196455.936823,
 "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026": 1798257694.1942677,
 "Geely to showcase robotic EV charging and AI agents at CES 2027": 1798218049.0444407,
@@ -4036,7 +4037,6 @@
 "OBSBOT wants to turn you into a one-person film crew. Can it?": 1798189338.0646133,
 "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access": 1798142457.8485446,
 "OpenAI explains how your personal data shapes what ChatGPT finds on the web": 1798214467.2317348,
-"OpenAI resumes testing model that wrote poetry and held a wedding": 1798110082.6498554,
 "Out, Back, Gone: The AI Leadership Shocks of 2026": 1798178444.4028022,
 "Pelican brass band Christmas carols": 1798214467.2317348,
 "Phancy Open-Sources Phai-E1, a 4B On-Device Planner for Robot Task Planning": 1798182078.016126,
@@ -4062,5 +4062,5 @@
 "YuanKong Intelligence Unveils Proactive Research Agent Fili, Open-Sources RSI4S-Bench With PKU": 1798164061.3919034,
 "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship": 1798182078.016126
 },
-"updated": 1798282878
+"updated": 1798286456
 }
