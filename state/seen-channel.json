@@ -391,6 +391,7 @@
 "1d15012ee9f9ebf8": 1797559267.4339263,
 "1d397b41b20198a6": 1797375669.9428384,
 "1d49701dd6f36d8e": 1796317260.686327,
+"1d49b68282349eb1": 1798484452.9607654,
 "1d546e49d38a9425": 1795356046.4670172,
 "1d57c4fef0996f76": 1794614452.5718107,
 "1d75aa3d672056d2": 1796677242.7262676,
@@ -776,7 +777,6 @@
 "34cd122c53412785": 1797688866.1811073,
 "34e5b84265e05529": 1795010505.0958245,
 "34e6b9d9badb3890": 1795557674.1138527,
-"34fc7f9035834703": 1794596436.9401884,
 "34fe6116a963c8b9": 1797847282.6786606,
 "34fe72167bb35075": 1797462078.4371681,
 "3506c468f9076a2f": 1796223693.0729768,
@@ -1463,7 +1463,6 @@
 "64c64f6e043c2a3e": 1796144470.8319004,
 "64cca365b932e22c": 1795010485.6693876,
 "64d1f5b30dad7f80": 1794873681.633083,
-"64d53d7eac68f7bd": 1794596436.9401884,
 "64f0d3b31b32431f": 1796864447.4358242,
 "652211f5c064d475": 1795028473.0808733,
 "65246a2075a5f010": 1796479247.1175175,
@@ -3356,6 +3355,7 @@
 "e3583bb0345f9a3d": 1796929277.031738,
 "e35e23761066b94a": 1798419668.4621694,
 "e370f30b9b8b334f": 1796238041.9389155,
+"e379b0fdb5d9482f": 1798484452.9607654,
 "e37acaaeb0557c5a": 1797382876.6778016,
 "e38c4f35418baa4a": 1797386479.648876,
 "e3915f7e4cf071c4": 1794830450.622839,
@@ -3791,6 +3791,7 @@
 "2026 was the year that AI changed security forever": 1798466474.4419932,
 "26 Indian AI Moments That Defined 2026, From SaaSpocalypse to Sovereign Models": 1798423267.3267,
 "6 ways to stick to your 2027 resolutions with Search": 1798477244.514785,
+"AI Agents Complicate the Lives of Human Customer Support Staff": 1798484452.9607685,
 "AI agents and AI-assisted peer reviews are standardizing statistical methods across science": 1798455685.896574,
 "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report": 1798369241.9703991,
 "AI models think GPT-6.2 Astra is hilarious, humans don't": 1798394434.4395223,
@@ -3848,7 +3849,6 @@
 "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds": 1798434043.966824,
 "Some Chinese developers adopt \u2018No Claude\u2019 licence to lock Anthropic out of AI models": 1798362061.5693035,
 "Some of AI\u2019s Newest Jobs Involve America\u2019s Oldest Treasures": 1798448481.899043,
-"Study finds AI chatbots abandon safe medical advice when users push back": 1798311643.0760021,
 "Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways": 1798347662.7997112,
 "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw": 1798448481.899043,
 "Tencent's Hy World 3 turns text or images into editable 3D worlds": 1798369241.9703991,
@@ -3862,6 +3862,7 @@
 "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law": 1798473654.6414523,
 "Two-Thirds of Meesho\u2019s Engineering Pods Now Run on AI Agents": 1798437679.7977037,
 "Users could be liable for what AI agents do, even when they have little control over them": 1798473654.6414523,
+"Vague prompts are holding your AI coding agent back, new benchmark shows": 1798484452.9607685,
 "Vibe Printing Is the Future of Manufacturing": 1798372861.4042866,
 "Wall Street\u2019s $940 Billion AI Question Is One CFOs Should Be Asking, Too": 1798477244.514785,
 "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps": 1798336856.6171346,
@@ -3873,5 +3874,5 @@
 "openJiuwen Adds Trajectory Diagnosis to AgentOS for Four-Stage Root-Cause Analysis": 1798347662.7997112,
 "\u2018Unplug the internet\u2019: Chinese firms scramble to halt cyberattacks on bank payment links": 1798452046.6691422
 },
-"updated": 1798480882
+"updated": 1798484452
 }
