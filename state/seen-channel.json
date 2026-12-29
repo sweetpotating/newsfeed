@@ -851,6 +851,7 @@
 "39df3f6c2ac9b171": 1797685251.6792266,
 "3a11543cdd86bb4d": 1797926459.305223,
 "3a27fecf1a9ceda1": 1796338884.125599,
+"3a36e284ab308d9e": 1798556469.9023552,
 "3a43949d6067dd72": 1795176078.9454055,
 "3a4989bd2ef4d6a4": 1796968860.1315455,
 "3a5846dc83001bf7": 1797508842.6116185,
@@ -2806,6 +2807,7 @@
 "bdbde92d53a412e1": 1796202060.5223596,
 "bdd1da4d1a543cec": 1795950065.1868114,
 "bdd4e3d5d7d11493": 1794852053.353344,
+"bddc4973d700cc28": 1798556466.641094,
 "bdff1bea945d11f1": 1796932869.9810343,
 "be0163bfa906d148": 1795143660.3730772,
 "be109759d1329087": 1794978050.6943226,
@@ -3796,7 +3798,6 @@
 "ffff64bdaa6416b1": 1797429675.8311105
 },
 "titles": {
-"\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts": 1798383644.7446065,
 "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave": 1798459281.9086037,
 "2026 was the year that AI changed security forever": 1798466474.4419932,
 "26 Indian AI Moments That Defined 2026, From SaaSpocalypse to Sovereign Models": 1798423267.3267,
@@ -3825,6 +3826,7 @@
 "Ant Group\u2019s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round": 1798524091.82214,
 "Ant Group\u2019s robotics startup Robbyant raises nearly $900 million in Series A funding": 1798534882.5683734,
 "Anthropic Engineer Admits Company Put Claude's PC Detective to Work": 1798455685.896574,
+"Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it": 1798556469.9023588,
 "Anthropic faces criticism over hidden data collection in Claude apps": 1798473654.6414523,
 "Anthropic removes Claude feature that silently scanned your devices": 1798545663.4523563,
 "Asia-Pacific ends 2026 on high cyber alert": 1798394434.4395223,
@@ -3846,7 +3848,6 @@
 "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic": 1798495273.9437752,
 "Cyient\u2019s AI Ambitions Face Earnings Test After DLM Unit Cuts Guidance": 1798452046.6691422,
 "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme": 1798419668.4621751,
-"Dedicated cryptanalysis safeguards for Gemini": 1798383644.7446065,
 "DeepLumen Reports Millions in AI\u2011Attributed Sales for Merchants Using Agentic Page": 1798495273.9437752,
 "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks": 1798444865.0140142,
 "Fewer Young Workers Are Getting Hired, but Don\u2019t Blame AI Alone: Study": 1798531244.1112719,
@@ -3915,5 +3916,5 @@
 "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say": 1798459281.9086037,
 "\u2018Unplug the internet\u2019: Chinese firms scramble to halt cyberattacks on bank payment links": 1798452046.6691422
 },
-"updated": 1798552864
+"updated": 1798556469
 }
