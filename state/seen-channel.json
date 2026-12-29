@@ -1103,6 +1103,7 @@
 "4c29da3e02ad81ef": 1795633252.692311,
 "4c5095311f1b4dea": 1795680073.3892362,
 "4c58a71e46ead95a": 1797026459.7155745,
+"4c61b77e01c4a423": 1798506063.3925664,
 "4c61b8d3dea819be": 1797328855.2939596,
 "4c744ffda7ac3f79": 1797771659.5095718,
 "4c74c11ad4f9a9e2": 1797476489.7705631,
@@ -1728,6 +1729,7 @@
 "75bc795675be2ffb": 1795482057.8535197,
 "75d05eeec7ffb275": 1795647640.7739863,
 "7606236b50e2b8f7": 1796176833.4208453,
+"7632d05c92691526": 1798506063.3925664,
 "763f7b94f11864e5": 1797292851.3483384,
 "7648ad28895ff5a0": 1796911232.010699,
 "764a6204930da7e6": 1795050074.1518528,
@@ -2040,6 +2042,7 @@
 "8a72f929318c9400": 1796814054.955435,
 "8a78e947006b8ea4": 1795604472.5216777,
 "8a7b8e753e94c23e": 1796943640.1429584,
+"8a858f5c3b708aa4": 1798506060.0957568,
 "8a8688d440a20455": 1796853674.9127018,
 "8aa194133e5b2e79": 1796216470.5667613,
 "8aae9c1c98948d27": 1795053664.8604789,
@@ -3079,7 +3082,6 @@
 "d124edb840af8531": 1797876076.945756,
 "d1265e1a5b40d05f": 1795424484.281591,
 "d128f9e32470a6db": 1796670049.21301,
-"d1318183fe172893": 1794618045.8518949,
 "d144f5d457deb607": 1796932869.9810343,
 "d146097754cee07a": 1794859237.5362618,
 "d15584fef8ff54e3": 1797303645.6247602,
@@ -3517,7 +3519,6 @@
 "ee275144086b8f52": 1796994059.2609286,
 "ee302e48ada32fb9": 1796475655.3390894,
 "ee40001d2b044da4": 1795136472.4860125,
-"ee44c6e40f82f98d": 1794618042.7771919,
 "ee4be3cb690d79b2": 1796342492.0477734,
 "ee7b04865fadb1d3": 1795672858.2322772,
 "ee80b3840846be52": 1795658443.6661701,
@@ -3779,6 +3780,7 @@
 "26 Indian AI Moments That Defined 2026, From SaaSpocalypse to Sovereign Models": 1798423267.3267,
 "6 ways to stick to your 2027 resolutions with Search": 1798477244.514785,
 "AI Agents Complicate the Lives of Human Customer Support Staff": 1798484452.9607685,
+"AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers": 1798506063.3925717,
 "AI agents and AI-assisted peer reviews are standardizing statistical methods across science": 1798455685.896574,
 "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report": 1798369241.9703991,
 "AI models think GPT-6.2 Astra is hilarious, humans don't": 1798394434.4395223,
@@ -3822,6 +3824,7 @@
 "Hongxin Electronics Unit, Zhejiang Lab and Partner Plan Linked Space AI Constellations": 1798347662.7997112,
 "It\u2019s Official. I\u2019m a Widget Guy Now": 1798369241.9703991,
 "I\u2019m ready to hand my inbox over to AI": 1798462885.3233805,
+"JCB, Google Cloud team up to explore AI agent payments": 1798506063.3925717,
 "Math Drama Is Officially the Sexiest Drama": 1798459281.9086037,
 "Meet Orion: A New Superhuman Optimization Software": 1798351351.1372771,
 "Meet Superintelligence 1: A 72.9M Reasoning Model": 1798369241.9703991,
@@ -3869,5 +3872,5 @@
 "openJiuwen Adds Trajectory Diagnosis to AgentOS for Four-Stage Root-Cause Analysis": 1798347662.7997112,
 "\u2018Unplug the internet\u2019: Chinese firms scramble to halt cyberattacks on bank payment links": 1798452046.6691422
 },
-"updated": 1798502478
+"updated": 1798506063
 }
