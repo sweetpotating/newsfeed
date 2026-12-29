@@ -896,7 +896,6 @@
 "3cf9cb1810b99b3d": 1797544837.7665257,
 "3cfb295ce50f3ddd": 1796936484.765188,
 "3d01fdb19e4f84d2": 1796353278.3816264,
-"3d20d3b647a192a3": 1794625258.213583,
 "3d2333bcfd691719": 1794837662.7217717,
 "3d29bd7a551d9d38": 1797793232.7525542,
 "3d2c7f7c4e5f6747": 1794859237.5362618,
@@ -1240,6 +1239,7 @@
 "5568840391b08b4b": 1796148083.1911194,
 "556c33c2ddf7914d": 1794834047.0977623,
 "556fdd1785a906b6": 1795622451.794625,
+"5576eac1a684a577": 1798516872.4783924,
 "55a3400960e7cab2": 1797559267.4339263,
 "55a7c1cde003f884": 1797451247.4279785,
 "55b27e67a153ce16": 1797181277.0735672,
@@ -1512,7 +1512,6 @@
 "684944ac89dce40e": 1796367669.4330919,
 "687cfa3e8742dfb8": 1795514461.902088,
 "68918ad7a3f80703": 1795474855.099371,
-"6894ee575f936a01": 1794625258.213583,
 "68a9d8ad06ef3e54": 1797620499.2684395,
 "68aa80377abeb3fb": 1795269641.8323648,
 "68b223ca4c39b4c8": 1797537708.3736374,
@@ -1819,7 +1818,6 @@
 "7bb189303efa6bab": 1797426074.840755,
 "7bc91eb31e2a31c9": 1795111265.6769104,
 "7bcdd61c0c049325": 1797944493.864123,
-"7bf34dfb27391e05": 1794625258.213583,
 "7bf7d34d6e314ff6": 1796734860.0937493,
 "7bf8937b38a7eda9": 1797886868.1111689,
 "7c0dd58e90a7018b": 1796302864.7394068,
@@ -3822,6 +3820,7 @@
 "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN": 1798347662.7997112,
 "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026": 1798408840.0441217,
 "Google Debuts Cryptographic Protections for Gemini AI": 1798473654.6414523,
+"Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon": 1798516872.4783957,
 "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption": 1798398046.2337894,
 "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography": 1798401660.318416,
 "Hackers Employ AI to Breach 50 Chinese Payments Firms": 1798419668.4621751,
@@ -3877,5 +3876,5 @@
 "openJiuwen Adds Trajectory Diagnosis to AgentOS for Four-Stage Root-Cause Analysis": 1798347662.7997112,
 "\u2018Unplug the internet\u2019: Chinese firms scramble to halt cyberattacks on bank payment links": 1798452046.6691422
 },
-"updated": 1798509676
+"updated": 1798516872
 }
