@@ -1891,6 +1891,7 @@
 "7fdb8f748811e656": 1795474849.0219686,
 "8013787e544fd084": 1797606058.9891267,
 "80276960a2904b2f": 1795593652.4731176,
+"8034d20d092200eb": 1798570861.8062868,
 "80354cb1b03e395f": 1795179672.4462285,
 "80406b89c5e98ff2": 1796191287.855851,
 "804442f2150583d9": 1795201257.348023,
@@ -3273,6 +3274,7 @@
 "dd73cd74bb28b935": 1794780043.1086981,
 "dd851624bab35d27": 1796385657.2173212,
 "dd8faa1c4cc5d6c5": 1798113683.8528376,
+"ddc45e268e88fca3": 1798570864.891771,
 "ddce663570739d6a": 1795402874.39982,
 "de0e4b16e80f88f8": 1796932869.9810343,
 "de1b36601c1b166d": 1797598885.177605,
@@ -3862,13 +3864,13 @@
 "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme": 1798419668.4621751,
 "DeepLumen Reports Millions in AI\u2011Attributed Sales for Merchants Using Agentic Page": 1798495273.9437752,
 "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks": 1798444865.0140142,
+"Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents": 1798570864.8917742,
 "Fewer Young Workers Are Getting Hired, but Don\u2019t Blame AI Alone: Study": 1798531244.1112719,
 "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks": 1798531244.1112719,
 "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026": 1798408840.0441217,
 "Get Ready for AI in Your Brain": 1798545663.4523563,
 "Google Debuts Cryptographic Protections for Gemini AI": 1798473654.6414523,
 "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon": 1798516872.4783957,
-"Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption": 1798398046.2337894,
 "Google says attacker stole code of Gemini AI models in cyber breach": 1798563673.180091,
 "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography": 1798401660.318416,
 "Hackers Employ AI to Breach 50 Chinese Payments Firms": 1798419668.4621751,
@@ -3935,5 +3937,5 @@
 "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say": 1798459281.9086037,
 "\u2018Unplug the internet\u2019: Chinese firms scramble to halt cyberattacks on bank payment links": 1798452046.6691422
 },
-"updated": 1798567276
+"updated": 1798570864
 }
