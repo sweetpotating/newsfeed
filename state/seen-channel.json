@@ -670,6 +670,7 @@
 "2c6452901ecbe75e": 1797685251.6792266,
 "2c86ca482cc7985f": 1796079659.433133,
 "2cad5195a2e5dd6d": 1795680073.3892362,
+"2caf8c9b9660004c": 1798664435.4484794,
 "2ccdd3d51b8e531c": 1798074044.8751054,
 "2cd55fdeb3c085db": 1798459281.908599,
 "2ce9d2f469c5192a": 1795132870.7120633,
@@ -2184,6 +2185,7 @@
 "904a9ce277716ae0": 1796414436.4195893,
 "904b9ecdada78d99": 1795575636.4898524,
 "904c4878b00a39aa": 1797231650.9286592,
+"905d53df459c2ae5": 1798664440.2500727,
 "9060bfdae5d3447c": 1796727647.3425977,
 "90663e918cfc0d6b": 1795046471.7222636,
 "90a5fa6e4ee6ab86": 1795014074.4549603,
@@ -3708,6 +3710,7 @@
 "f52dec267e27d490": 1796223679.712905,
 "f53fd1678a52afdd": 1796821277.8616,
 "f541d38555b14823": 1797883287.6224964,
+"f55fa302e92acc4d": 1798664440.2500727,
 "f563bf6218bd08db": 1796479255.4106364,
 "f574fa8284040c6d": 1795352461.243224,
 "f5c5d20d8d43dcab": 1794916858.025446,
@@ -3769,7 +3772,6 @@
 "f9d9707c57d84a77": 1797264085.287311,
 "f9e1c8d3a9bb7305": 1795028460.8954015,
 "f9ee5e0fe30ae4b4": 1798023691.4685743,
-"f9f788924ea23690": 1794772872.9747858,
 "fa0a18ecb95f991d": 1797534087.5235832,
 "fa20b03d54383961": 1796677242.7262676,
 "fa239ab50f6bb404": 1796562050.1767402,
@@ -3907,7 +3909,6 @@
 "Anthropic removes Claude feature that silently scanned your devices": 1798545663.4523563,
 "Baidu's Kunlunxin Explores Radiation-Resistant Chip Changes With Space Computing Firms": 1798509676.562802,
 "Beyond SEO and GEO: Synscribe publishes the Agentic Discovery Playbook to help companies get chosen by AI agents": 1798646467.3425457,
-"Businesses Reckon With Big Tickets for Cyber Insurance in 2027": 1798488055.023333,
 "ByteDance Seed Formally Launches SeedWorld World Model With Programmable Control": 1798599675.6980798,
 "ByteDance\u2019s SeedWorld lets users draw motion paths to control AI-generated worlds": 1798621242.7052152,
 "CFOs Head Into 2027 With New Investment Priorities": 1798624888.0327666,
@@ -3940,6 +3941,7 @@
 "Get Ready for AI in Your Brain": 1798545663.4523563,
 "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents": 1798660850.347702,
 "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon": 1798516872.4783957,
+"Google Helps Japan\u2019s JCB Embrace Agentic Commerce": 1798664440.250077,
 "Google Turns to Labs to Develop Consumer AI Products": 1798574452.0965078,
 "Google pulls yet another Pixel AI feature that it hyped at launch": 1798642841.563947,
 "Google says attacker stole code of Gemini AI models in cyber breach": 1798563673.180091,
@@ -3957,6 +3959,7 @@
 "Jarvis": 1798596071.9926355,
 "Lenovo\u2019s leaked six-in-one ThinkBook concept doubles as a dual-monitor workstation": 1798614042.601237,
 "Marriott Lets AI Assign the Rooms. Next, It Wants to Sell the View": 1798650038.8972178,
+"Mastercard (MA) Is Betting on AI-Powered Payments. Hedge Funds Are Taking Notice": 1798664440.250077,
 "Medical journal NEJM AI makes AI checks a standard part of peer review": 1798660850.347702,
 "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment": 1798624888.0327666,
 "Meta AI chief Wang apologises for language after \u2018humans are so stupid\u2019 leak": 1798603274.1238844,
@@ -4017,5 +4020,5 @@
 "\u2018AI vs AI\u2019: Hong Kong plans cyber defence trials as financial security threats grow": 1798621242.7052152,
 "\u2018Muddled middle\u2019: the US AI chip dilemma \u2013 restrict China\u2019s rise or keep selling to it?": 1798581700.2714038
 },
-"updated": 1798660850
+"updated": 1798664440
 }
