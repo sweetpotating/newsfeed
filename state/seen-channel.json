@@ -885,6 +885,7 @@
 "3b535143f8aa33bc": 1796911248.5378644,
 "3b65e2dfdfb84677": 1796979656.5500083,
 "3b67d030105fd275": 1795557674.1138527,
+"3b87822f91e3b286": 1798588913.643364,
 "3ba0eececac982be": 1797962494.2089012,
 "3bb3fee252e77208": 1795050086.6569324,
 "3bde5f38d5a57179": 1795561244.7020266,
@@ -1072,7 +1073,6 @@
 "4928e8bf86ead0c3": 1795111252.13563,
 "492b04f4cd88c4f7": 1796659273.870757,
 "493243503d691bad": 1796328028.8707743,
-"494b304e3f9de85a": 1794697265.1060216,
 "4965e480606d580d": 1796101276.1348517,
 "499fbc0b51a839c1": 1795543270.4008124,
 "49a2ee846d5fba94": 1795788079.3192942,
@@ -1756,6 +1756,7 @@
 "767383a1b183f999": 1798102880.8708675,
 "76956ac77bda7700": 1797447670.8345964,
 "76a8a7a5d82df93a": 1796126450.8967853,
+"76b7a8e04bd2e829": 1798588913.643364,
 "76cc7ca6fb2076f1": 1795003262.7659748,
 "76d120eb7454ab39": 1798002076.921202,
 "76e7aa519b198538": 1796349639.0462039,
@@ -3907,6 +3908,7 @@
 "OpenAI Focuses on Revenue After Missing Internal Targets": 1798473654.6414523,
 "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO": 1798542083.4652698,
 "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser": 1798538476.8528266,
+"Paychex\u2019s AI Runs 150,000 Payrolls Without a Human": 1798588913.6433668,
 "PlayStation has been training AI on your personal data for months": 1798552864.7538853,
 "Rokid to showcase full-color AI glasses and gesture-control ring at CES 2027": 1798448481.899043,
 "Run Finance CEO: agents are \u2018only as good as the data underneath them\u2019": 1798477244.514785,
@@ -3941,6 +3943,7 @@
 "Users could be liable for what AI agents do, even when they have little control over them": 1798473654.6414523,
 "Vague prompts are holding your AI coding agent back, new benchmark shows": 1798484452.9607685,
 "Wall Street\u2019s $940 Billion AI Question Is One CFOs Should Be Asking, Too": 1798477244.514785,
+"We dug, we pestered, we published: our favorite scoops of 2026": 1798588913.6433668,
 "What Is MCP? How It Works, What It Costs and Where It Fails": 1798477244.514785,
 "What Is a Decision Model? How It Works, Best Models and Limits": 1798452046.6691422,
 "What Is a Token Factory? How It Works, Costs and Limits": 1798495273.9437752,
@@ -3955,5 +3958,5 @@
 "\u2018Muddled middle\u2019: the US AI chip dilemma \u2013 restrict China\u2019s rise or keep selling to it?": 1798581700.2714038,
 "\u2018Unplug the internet\u2019: Chinese firms scramble to halt cyberattacks on bank payment links": 1798452046.6691422
 },
-"updated": 1798585248
+"updated": 1798588913
 }
