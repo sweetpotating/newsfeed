@@ -1847,7 +1847,6 @@
 "7a4df509fdfdfb1f": 1795086059.659375,
 "7a5c4bf56bc66e03": 1795348848.9352205,
 "7a740ce3d87d7d5f": 1797555653.873984,
-"7a759afce3cc1171": 1794805272.6414149,
 "7a77326c3a977fd6": 1797624067.558543,
 "7aa2a4b9695209e3": 1797926459.305223,
 "7ac367c03d548172": 1796662864.2383611,
@@ -2386,6 +2385,7 @@
 "9d66665f419c7889": 1797037269.4151647,
 "9d7c91ecb4bbebdb": 1796824877.737269,
 "9d8294588bf0e28a": 1796738449.3339272,
+"9d915cf151f3d357": 1798696870.7144682,
 "9da7ca7c62cbfc92": 1796299266.7901762,
 "9daad5e417cabf73": 1796961662.7860394,
 "9db0edfc2ece3c1b": 1795096879.065799,
@@ -3499,6 +3499,7 @@
 "e8b0b27b9bb23791": 1795842038.9242225,
 "e8ba8199793855bb": 1798563673.1800838,
 "e8bc0ab84cd6578c": 1795770063.7225323,
+"e8cfcb934d2f2be0": 1798696870.7144682,
 "e8dcc446086980bc": 1795597234.1684332,
 "e8e24b71459b7e63": 1797141660.571781,
 "e8e7bbe5b5ceefc1": 1797242437.599279,
@@ -3725,7 +3726,6 @@
 "f6a6aea44d093370": 1796756489.4782114,
 "f6dd18d9db360b82": 1797696073.1978233,
 "f6ef5383946bde9e": 1796828464.014597,
-"f7056c5e8f2de875": 1794801643.995253,
 "f7509de44a25f6ef": 1796349639.0462039,
 "f75f1d7801f57c3c": 1798646467.3425398,
 "f76d84baef1a4e31": 1796698873.6312678,
@@ -3911,6 +3911,7 @@
 "CFOs Head Into 2027 With New Investment Priorities": 1798624888.0327666,
 "Car Dealers Learn AI Agents Drive Hard Bargains": 1798650038.8972178,
 "Cash Rules Everything Around Me | Agent Provocateur": 1798567276.9985821,
+"Cash is king again? AI cyberattacks give physical money a new lease of life": 1798696870.7144735,
 "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO": 1798542083.4652698,
 "China eyes AI breakthrough in chip design, but US models remain crucial to progress": 1798646467.3425457,
 "China races to contain widening AI cyberattacks as businesses struggle to keep pace": 1798621242.7052152,
@@ -3935,7 +3936,6 @@
 "From Alzheimer\u2019s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups": 1798632081.7740686,
 "Get Ready for AI in Your Brain": 1798545663.4523563,
 "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents": 1798660850.347702,
-"Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon": 1798516872.4783957,
 "Google Helps Japan\u2019s JCB Embrace Agentic Commerce": 1798664440.250077,
 "Google Turns to Labs to Develop Consumer AI Products": 1798574452.0965078,
 "Google pulls yet another Pixel AI feature that it hyped at launch": 1798642841.563947,
@@ -3997,6 +3997,7 @@
 "UK financial services workers are concerned about the AI skills gap - Imperial College London": 1798552864.7538853,
 "US chip bill targets China\u2019s open-weight AI models, but can Washington curb their rise?": 1798549285.6302435,
 "Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking": 1798534882.5683734,
+"Verizon's CEO Says AI Agents Will Need Their Own Plans": 1798696870.7144735,
 "We dug, we pestered, we published: our favorite scoops of 2026": 1798588913.6433668,
 "What Is an Agent Harness? How It Works, What It Costs and Where It Fails": 1798628448.939058,
 "What\u2019s stopping AI agents from conquering the point of sale?": 1798682449.377007,
@@ -4012,5 +4013,5 @@
 "\u2018AI vs AI\u2019: Hong Kong plans cyber defence trials as financial security threats grow": 1798621242.7052152,
 "\u2018Muddled middle\u2019: the US AI chip dilemma \u2013 restrict China\u2019s rise or keep selling to it?": 1798581700.2714038
 },
-"updated": 1798689633
+"updated": 1798696870
 }
