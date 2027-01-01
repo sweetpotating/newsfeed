@@ -796,6 +796,7 @@
 "35597feaa6ad7075": 1796619653.5012906,
 "357aa42f9e6729e7": 1794920483.2775605,
 "357d085ae06f4ca2": 1794938469.6123438,
+"357f8e44f12555da": 1798779689.082982,
 "359e27edce8abb11": 1795158067.1626744,
 "35a9e643978725eb": 1794938504.7159865,
 "35af1a8604b2c7e7": 1797415302.8298988,
@@ -1438,7 +1439,6 @@
 "623c0c8fb58c6af4": 1794934894.502341,
 "6257795beddeab93": 1796760051.1828725,
 "626b110871931b03": 1796734860.0937493,
-"626f4d5ae1ffaa3a": 1794888073.9323688,
 "6276ecf02783ca15": 1797397280.4288492,
 "62aa3426d4512f79": 1796403688.6460412,
 "62ee2aaf0f75849d": 1798614033.6300795,
@@ -2258,7 +2258,6 @@
 "9672a0fff0923805": 1798552864.7538798,
 "9683cedec3dedaae": 1796598070.9518254,
 "969105c0b4616364": 1796374841.9647887,
-"9692d7cd9d7c3ef7": 1794891656.257019,
 "96adeae68baa7b4b": 1794938504.7159865,
 "96ae8fb366f6fd89": 1797289247.2230492,
 "970c00e84c491b59": 1797285666.4964633,
@@ -3880,7 +3879,6 @@
 "How to get the AI pop-ups in your Google Docs to go away": 1798646467.3425457,
 "Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s": 1798768891.260963,
 "Huawei's 2026 Revenue Set to Hit Record $150 Billion": 1798628448.939058,
-"In annual letter, Huawei vows to bet big on AI computing infrastructure next year": 1798603274.1238844,
 "Indian AI Raised $1.7 Bn in 2026\u2014And Left Most Startups Out in the Cold": 1798639254.5782275,
 "India\u2019s Banks are Losing to Hackers in the Race Against Time": 1798714876.6434283,
 "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow": 1798714876.6434283,
@@ -3892,7 +3890,6 @@
 "Mastercard (MA) Is Betting on AI-Powered Payments. Hedge Funds Are Taking Notice": 1798664440.250077,
 "Medical journal NEJM AI makes AI checks a standard part of peer review": 1798660850.347702,
 "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment": 1798624888.0327666,
-"Meta AI chief Wang apologises for language after \u2018humans are so stupid\u2019 leak": 1798603274.1238844,
 "Microsoft AI Chief Predicts Warns Agents Could Soon Alone Run Companies": 1798624888.0327666,
 "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging": 1798639254.5782275,
 "OpenAI chair says AI could replace sales development workers": 1798632081.7740686,
@@ -3916,6 +3913,7 @@
 "Timekettle previews AI translation feature that remembers names and terminology across conversations": 1798718468.4020808,
 "Verizon's CEO Says AI Agents Will Need Their Own Plans": 1798696870.7144735,
 "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove": 1798704057.2937257,
+"Want AI to recommend your business? An AEO expert shared 3 tips on how.": 1798779689.0829856,
 "What Is an Agent Harness? How It Works, What It Costs and Where It Fails": 1798628448.939058,
 "What to know before giving personal AI agents access to your data or money": 1798740062.0721128,
 "What\u2019s stopping AI agents from conquering the point of sale?": 1798682449.377007,
@@ -3929,5 +3927,5 @@
 "\u2018Rice of electronics\u2019 faces mixed fortunes in 2027 as AI server demand grows": 1798725655.8396862,
 "\ud83e\udde0 Will Your Bank Be Hacked? 153 Banks Hit in 60 Days": 1798725655.8396862
 },
-"updated": 1798776054
+"updated": 1798779689
 }
