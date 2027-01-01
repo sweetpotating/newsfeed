@@ -1541,6 +1541,7 @@
 "69a68ba1adee9535": 1796184047.6987357,
 "69a954a7432fe300": 1795532465.8254974,
 "69b29be5b4cd3d21": 1795176064.5739264,
+"69d0dd9657113279": 1798768891.260958,
 "69dc891839a1412e": 1797411651.5269303,
 "69dfe37cd92889db": 1796076066.6279695,
 "69e719c18503c321": 1797462069.5344543,
@@ -3656,6 +3657,7 @@
 "f563bf6218bd08db": 1796479255.4106364,
 "f574fa8284040c6d": 1795352461.243224,
 "f5c5d20d8d43dcab": 1794916858.025446,
+"f61bf40552875261": 1798768891.260958,
 "f6230ed6d5869292": 1797300069.1869345,
 "f6307ef47d7bee08": 1797022881.5044277,
 "f63c4d8b71c53fa6": 1797865286.0954015,
@@ -3815,7 +3817,6 @@
 "2026: Top five AI stories of the year": 1798711289.4036334,
 "2026: a year in art on The Verge": 1798722051.3338006,
 "2026\u2019s biggest power play": 1798718468.4020808,
-"30 People Who Will Shape Indian AI in 2027, From Model Builders to Ministers": 1798596071.9926355,
 "5 States Ring in 2027 With New Automated Decision-Making Rules": 1798660850.347702,
 "5 Ways AI Changed What B2B Companies Get Paid For": 1798711289.4036334,
 "54 Executives Weigh In on How Far AI Should Go": 1798628448.939058,
@@ -3872,6 +3873,7 @@
 "From Alzheimer\u2019s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups": 1798632081.7740686,
 "From kung fu robots to the Microducks, 2026 offered clues about how close robots are to becoming part of everyday life | 2026 in Review": 1798711289.4036334,
 "Frontier Radar #6: Thinking in the age of its technological reproducibility": 1798725655.8396862,
+"Galbot Says Galbot-RUA Tops RoboDojo Agent Track With 95.65% Task Success Rate": 1798768891.260963,
 "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents": 1798660850.347702,
 "Google Helps Japan\u2019s JCB Embrace Agentic Commerce": 1798664440.250077,
 "Google pulls yet another Pixel AI feature that it hyped at launch": 1798642841.563947,
@@ -3880,6 +3882,7 @@
 "Grok 5 and River-1-Base": 1798761679.633445,
 "Horizon Robotics overtakes Nvidia in China\u2019s advanced driver-assistance chip market": 1798614042.601237,
 "How to get the AI pop-ups in your Google Docs to go away": 1798646467.3425457,
+"Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s": 1798768891.260963,
 "Huawei's 2026 Revenue Set to Hit Record $150 Billion": 1798628448.939058,
 "In annual letter, Huawei vows to bet big on AI computing infrastructure next year": 1798603274.1238844,
 "Indian AI Raised $1.7 Bn in 2026\u2014And Left Most Startups Out in the Cold": 1798639254.5782275,
@@ -3887,7 +3890,6 @@
 "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow": 1798714876.6434283,
 "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks": 1798628448.939058,
 "I\u2019m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes": 1798714876.6434283,
-"Jarvis": 1798596071.9926355,
 "Lenovo\u2019s leaked six-in-one ThinkBook concept doubles as a dual-monitor workstation": 1798614042.601237,
 "MOSI Intelligence Launches Mossdive, a Full-Duplex Voice Agent That Operates Macs": 1798682449.377007,
 "Marriott Lets AI Assign the Rooms. Next, It Wants to Sell the View": 1798650038.8972178,
@@ -3934,5 +3936,5 @@
 "\u2018Rice of electronics\u2019 faces mixed fortunes in 2027 as AI server demand grows": 1798725655.8396862,
 "\ud83e\udde0 Will Your Bank Be Hacked? 153 Banks Hit in 60 Days": 1798725655.8396862
 },
-"updated": 1798765276
+"updated": 1798768891
 }
