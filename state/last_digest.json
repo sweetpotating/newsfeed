@@ -1,45 +1,45 @@
 {
-"generated": 1798797696,
+"generated": 1798848086,
 "posts": [
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/\">Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</a></b>\n<i>The Decoder · 🟧 Claude · 2h ago</i>\n\nThe leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic…\n\n<a href=\"https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png"
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/\">SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</a></b>\n<i>The Decoder · 🟧 Claude · 🟢 ChatGPT · ⚡ Grok · 7h ago</i>\n\nGrok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX&#x27;s platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with…\n\n<a href=\"https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/\">Read more →</a>",
+"photo": "http://the-decoder.com/wp-content/uploads/2027/01/Introducing-Grok-5-1.mp4"
 },
 {
-"text": "🤖 AI Platform\n<b><a href=\"https://www.pymnts.com/news/artificial-intelligence/2027/new-ai-tools-could-cut-bank-costs-and-speed-up-security-fixes/\">New AI Tools Could Cut Bank Costs and Speed Up Security Fixes</a></b>\n<i>PYMNTS · 🟢 ChatGPT · 58m ago</i>\n\nIn a relatively quiet week for the U.S. frontier labs, Chinese open-weight developers filled the gap. Four shipped models during Christmas week, all aimed at the document processing and computer use that enterprises want to automate. OpenAI Opens GPT-6.2 Cyber to Vetted Defender…\n\n<a href=\"https://www.pymnts.com/news/artificial-intelligence/2027/new-ai-tools-could-cut-bank-costs-and-speed-up-security-fixes/\">Read more →</a>",
-"photo": "https://www.pymnts.com/wp-content/uploads/2027/01/SB1-AI-bank-security-tools-1.jpeg?w=457"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/\">OpenAI&#x27;s desktop app kept sending local code to its servers despite privacy opt-outs</a></b>\n<i>The Decoder · 🟢 ChatGPT · 59m ago</i>\n\nOpenAI&#x27;s desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled th…\n\n<a href=\"https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/\">Read more →</a>",
-"photo": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
-},
-{
-"text": "🤖 AI Platform\n<b><a href=\"https://pandaily.com/huawei-ascend-atlas-650e-deepseek-v4-1-flash-inference-optimization\">Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s</a></b>\n<i>Pandaily (China) · 🐳 DeepSeek · 🌏 Asia · 8h ago</i>\n\nHuawei says its Ascend Atlas 650E pushed DeepSeek-V4.1-Flash per-card decode throughput past 5,000 tokens/s at 128K context in a vLLM-Ascend v0.35.0rc proof-of-concept build.\n\n<a href=\"https://pandaily.com/huawei-ascend-atlas-650e-deepseek-v4-1-flash-inference-optimization\">Read more →</a>",
-"photo": "https://cms-image.pandaily.com/1/pick1_atlas_650e_deepseek_inference_e129c9ed46.png"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models\">China’s lifestyle app Rednote quietly makes AI push with Dots models</a></b>\n<i>SCMP – Tech · 🌏 Asia · 2h ago</i>\n\nRednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI…\n\n<a href=\"https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models\">Read more →</a>",
-"photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=5JO-C6PA&v=1798709392"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents\">The Coming of Age for AI Coding Agents</a></b>\n<i>Analytics India Magazine · 🌏 Asia · 4h ago</i>\n\nIn 2025, AI tools struggled to perform complex software tasks reliably and work independently across large codebases. All that changed this year.\n\n<a href=\"https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents\">Read more →</a>",
-"photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798695880996-a62q.jpg"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate\">Galbot Says Galbot-RUA Tops RoboDojo Agent Track With 95.65% Task Success Rate</a></b>\n<i>Pandaily (China) · 🌏 Asia · 8h ago</i>\n\nGalbot says its Galbot-RUA robot-use agent ranked first on the RoboDojo Agent Track with a 95.65% task success rate, 12.84 points ahead of the runner-up.\n\n<a href=\"https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate\">Read more →</a>",
-"photo": "https://cms-image.pandaily.com/1/pick6_galbot_rua_robot_manipulation_4dcce687d7.png"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027\">Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?</a></b>\n<i>SCMP – Tech · 🌏 Asia · 9h ago</i>\n\nChinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the US will enforce new curbs on overseas chi…\n\n<a href=\"https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027\">Read more →</a>",
-"photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/eb674a7e-c040-4a9f-8ef4-e683e679d254_a49e5d74.jpg?itok=Torc0QQK&v=1798528508"
-},
-{
-"text": "🌐 AI Industry\n<b><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU4yZjh6Zy1uOXRvRV92VWVkTTRLMmF4MlA3Tkk2NXlZREtEM3Z2OGswOFNhUW43dFRUN3RWdFB0YTYxRVp6NVRWdkd0VFJwS1JRTHhCbXJadGE0VnRyWU1nWFNienFKdzJ2LWtMNjhFRldyYmRRRmNLbXN5Vkc4cThWc0RBcWp6N3hPMw?oc=5\">2 Border Patrol agents injured while trying to stop car in West Texas; 10 taken into custody</a></b>\n<i>Yahoo · 11h ago</i>\n\n<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU4yZjh6Zy1uOXRvRV92VWVkTTRLMmF4MlA3Tkk2NXlZREtEM3Z2OGswOFNhUW43dFRUN3RWdFB0YTYxRVp6NVRWdkd0VFJwS1JRTHhCbXJadGE0VnRyWU1nWFNienFKdzJ2LWtMNjhFRldyYmRRRmNLbXN5Vkc4cThWc0RBcWp6N3hPMw?oc=5\">Read more →</a>",
+"text": "🤖 AI Platform\n<b><a href=\"https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html\">OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&#x27;s RAISE Act, which goes into effect Jan. 1</a></b>\n<i>CNBC Tech · 🟧 Claude · 🟢 ChatGPT · 6h ago</i>\n\nThe RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.\n\n<a href=\"https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html\">Read more →</a>",
 "photo": null
 },
 {
-"text": "🌐 AI Industry\n<b><a href=\"https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\">AI is coming up with math that even experts find strange</a></b>\n<i>TechCrunch AI · 14h ago</i>\n\nAI may be coming up with ideas of its own now, including a strange new kind of math.\n\n<a href=\"https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\">Read more →</a>",
-"photo": null
+"text": "🤖 AI Platform\n<b><a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">Anthropic says it ‘unintentionally’ sent chat and location data to a third party</a></b>\n<i>The Verge – AI · 🟧 Claude · 7h ago</i>\n\nAnthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &quot;Sift doesn&#x27;t need all this data, and we shouldn&#x27;t have sent it,&quot; as reported e…\n\n<a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">Read more →</a>",
+"photo": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge\">US AI models are pulling ahead, but Beijing still has an edge</a></b>\n<i>SCMP – Tech · 🟢 ChatGPT · 🐳 DeepSeek · 🌏 Asia · 11h ago</i>\n\nAI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within thr…\n\n<a href=\"https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge\">Read more →</a>",
+"photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/fa127c9b-c399-4751-ace5-e74be0cb9ba8_50cc708c.jpg?itok=y-hTHDle&v=1798616510"
+},
+{
+"text": "🤖 AI Platform\n<b><a href=\"https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/\">Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI&#x27;s first push for more efficient AI training</a></b>\n<i>The Decoder · ⚡ Grok · 9h ago</i>\n\nThe US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 mi…\n\n<a href=\"https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/\">Read more →</a>",
+"photo": "http://the-decoder.com/wp-content/uploads/2027/01/river-1_trailer.mp4"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/metax-open-source-strategic-choice-maca-annual-conference\">MetaX Makes Open Source a Strategic Choice, Citing 70+ GitHub Projects in 2026</a></b>\n<i>Pandaily (China) · 🌏 Asia · 41m ago</i>\n\nMetaX CTO Yang Jian said at the MACA Open Source Annual Conference 2026 that the GPU maker has made open source a strategic choice, citing 70+ GitHub projects in 2026.\n\n<a href=\"https://pandaily.com/metax-open-source-strategic-choice-maca-annual-conference\">Read more →</a>",
+"photo": "https://cms-image.pandaily.com/1/pick3_metax_open_source_gpu_f121cd0a73.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent\">Alibaba&#x27;s Accio Team Open-Sources SkyCUA, a Dual-Speed Real-Time Computer-Use Agent</a></b>\n<i>Pandaily (China) · 🌏 Asia · 41m ago</i>\n\nAlibaba&#x27;s Accio team and collaborators open-sourced SkyCUA, a dual-speed computer-use agent whose authors report up to 4x faster model time on desktop and web tasks.\n\n<a href=\"https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent\">Read more →</a>",
+"photo": "https://cms-image.pandaily.com/1/pick2_skycua_computer_use_agent_515625a428.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\">Plaud says a hacker may have accessed your private recordings and conversations</a></b>\n<i>The Verge – AI · 2h ago</i>\n\nHas someone ever recorded you with a Plaud AI voice recorder? It&#x27;s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the m…\n\n<a href=\"https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\">Read more →</a>",
+"photo": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/\">Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</a></b>\n<i>The Decoder · 6h ago</i>\n\nDozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft&#x27;s research shows how a single attacker can put AI agents to work for days…\n\n<a href=\"https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/\">Read more →</a>",
+"photo": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png"
+},
+{
+"text": "🌐 AI Industry\n<b><a href=\"https://www.pymnts.com/news/artificial-intelligence/2027/deep-ai-rollouts-expose-readiness-gaps-locked-in-before-2022/\">Deep AI Rollouts Expose Readiness Gaps Locked in Before 2022</a></b>\n<i>PYMNTS · 9h ago</i>\n\nEnterprises pushing artificial intelligence deeper into daily operations are running into a less obvious barrier than model costs: legacy habits and structural friction that surface only after deployment scales. PYMNTS Intelligence data from the September edition of “The Enterpr…\n\n<a href=\"https://www.pymnts.com/news/artificial-intelligence/2027/deep-ai-rollouts-expose-readiness-gaps-locked-in-before-2022/\">Read more →</a>",
+"photo": "https://www.pymnts.com/wp-content/uploads/2025/06/enterprises-AI-assistants.png?w=457&quality=82"
 }
 ]
 }
